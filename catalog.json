@@ -1,6 +1,6 @@
 {
  "schema": 4,
- "updated": "2026-11-28T17:42:01.041283Z",
+ "updated": "2026-11-29T12:00:57.113175Z",
  "mods": [
   {
    "id": 236395291,
@@ -542,6 +542,35 @@
    ]
   },
   {
+   "id": 1425519292,
+   "popularity": 0,
+   "updated": 1792412995,
+   "name": "isaac-russian-translation-for-mods",
+   "author": "blackhellvelz-prog",
+   "description": "Russian translation for popular Isaac mods — works only when the game language is Russian. [h1]Русский перевод модов (Russian Translation for Mods)[/h1] Русский перевод популярных модов поверх Mod Translator : здесь то, чего в нём нет. Работает только при русском языке игры — с английским игра и моды остаются как есть. [h2]Что переведено[/h2] Предметы, брелоки, карты, пилюли — названия, надписи при подборе и описания EID (около 900 названий и 2000 описаний): Fiend Folio, IPECAC, Lost and Forgotten, Furtherance, Heaven's Call, Magic-Expanded, Flipped Runes и небольшие моды; эффекты золотых брелоков и Маминой шкатулки, права первородства, огоньки Книги добродетелей. Passive Skill Trees — все узлы, названия деревьев, справка (с русскими картинками), полоса уровня. Меню Dead Sea Scrolls всех модов (настройки, заголовки журналов, подсказки), разделы Mod Config Menu , статьи Encyclopedia (глав",
+   "icon": null,
+   "categories": [
+    "items",
+    "lang"
+   ],
+   "lua": true,
+   "game": "repentance",
+   "tags": [
+    "binding-of-isaac",
+    "isaac-mod",
+    "lua",
+    "repentogon"
+   ],
+   "officialLatest": null,
+   "source": "github.com/blackhellvelz-prog/isaac-russian-translation-for-mods",
+   "versions": [
+    {
+     "version": "2026-10-19",
+     "url": "https://github.com/blackhellvelz-prog/isaac-russian-translation-for-mods/archive/refs/heads/main.zip"
+    }
+   ]
+  },
+  {
    "id": 1428144012,
    "popularity": 0,
    "updated": 1792591965,
@@ -573,35 +602,6 @@
     {
      "version": "0.1.0",
      "url": "https://github.com/andret2344/tlost-double-hc/releases/download/v0.1.0/tlost-double-hc-0.1.0.zip"
-    }
-   ]
-  },
-  {
-   "id": 1425519292,
-   "popularity": 0,
-   "updated": 1792412995,
-   "name": "isaac-russian-translation-for-mods",
-   "author": "blackhellvelz-prog",
-   "description": "Russian translation for popular Isaac mods — works only when the game language is Russian. [h1]Русский перевод модов (Russian Translation for Mods)[/h1] Русский перевод популярных модов поверх Mod Translator : здесь то, чего в нём нет. Работает только при русском языке игры — с английским игра и моды остаются как есть. [h2]Что переведено[/h2] Предметы, брелоки, карты, пилюли — названия, надписи при подборе и описания EID (около 900 названий и 2000 описаний): Fiend Folio, IPECAC, Lost and Forgotten, Furtherance, Heaven's Call, Magic-Expanded, Flipped Runes и небольшие моды; эффекты золотых брелоков и Маминой шкатулки, права первородства, огоньки Книги добродетелей. Passive Skill Trees — все узлы, названия деревьев, справка (с русскими картинками), полоса уровня. Меню Dead Sea Scrolls всех модов (настройки, заголовки журналов, подсказки), разделы Mod Config Menu , статьи Encyclopedia (глав",
-   "icon": null,
-   "categories": [
-    "items",
-    "lang"
-   ],
-   "lua": true,
-   "game": "repentance",
-   "tags": [
-    "binding-of-isaac",
-    "isaac-mod",
-    "lua",
-    "repentogon"
-   ],
-   "officialLatest": null,
-   "source": "github.com/blackhellvelz-prog/isaac-russian-translation-for-mods",
-   "versions": [
-    {
-     "version": "2026-10-19",
-     "url": "https://github.com/blackhellvelz-prog/isaac-russian-translation-for-mods/archive/refs/heads/main.zip"
     }
    ]
   },
@@ -1542,6 +1542,33 @@
    ]
   },
   {
+   "id": 616186377,
+   "popularity": 0,
+   "updated": 1679260415,
+   "name": "TBoI-Mod-Love-Burns",
+   "author": "zWolfrost",
+   "description": "The Binding of Isaac mod that adds an item that gives fire invulnerability + 1 tear up",
+   "icon": null,
+   "categories": [
+    "items",
+    "skins"
+   ],
+   "lua": true,
+   "game": "repentance",
+   "tags": [
+    "tboi",
+    "the-binding-of-isaac"
+   ],
+   "officialLatest": "1.0.0",
+   "source": "github.com/zWolfrost/TBoI-Mod-Love-Burns",
+   "versions": [
+    {
+     "version": "1.0.0",
+     "url": "https://github.com/zWolfrost/TBoI-Mod-Love-Burns/releases/download/v1.0.0/Love.Burns.v1.0.0.zip"
+    }
+   ]
+  },
+  {
    "id": 780336052,
    "popularity": 0,
    "updated": 1712397705,
@@ -1567,33 +1594,6 @@
     {
      "version": "2024-04-06",
      "url": "https://github.com/D00NIK/Starterr/archive/refs/heads/main.zip"
-    }
-   ]
-  },
-  {
-   "id": 616186377,
-   "popularity": 0,
-   "updated": 1679260415,
-   "name": "TBoI-Mod-Love-Burns",
-   "author": "zWolfrost",
-   "description": "The Binding of Isaac mod that adds an item that gives fire invulnerability + 1 tear up",
-   "icon": null,
-   "categories": [
-    "items",
-    "skins"
-   ],
-   "lua": true,
-   "game": "repentance",
-   "tags": [
-    "tboi",
-    "the-binding-of-isaac"
-   ],
-   "officialLatest": "1.0.0",
-   "source": "github.com/zWolfrost/TBoI-Mod-Love-Burns",
-   "versions": [
-    {
-     "version": "1.0.0",
-     "url": "https://github.com/zWolfrost/TBoI-Mod-Love-Burns/releases/download/v1.0.0/Love.Burns.v1.0.0.zip"
     }
    ]
   },
@@ -2224,31 +2224,6 @@
    ]
   },
   {
-   "id": 78008581,
-   "popularity": 2,
-   "updated": 1678288822,
-   "name": "the-hiding-of-isaac",
-   "author": "olafurw",
-   "description": "The Hiding of Isaac is a stealth focused mod for AB+. It's is very early development so do not expect a full fledged experience now. The general idea is to make a game mode where you sneak around the levels, bypass enemies, pick locks, backstab and stealth around enemies. Follow the mod on GitHub: https://github.com/olafurw/the-hiding-of-isaac",
-   "icon": null,
-   "categories": [
-    "bosses",
-    "items",
-    "skins"
-   ],
-   "lua": true,
-   "game": "afterbirth",
-   "tags": [],
-   "officialLatest": null,
-   "source": "github.com/olafurw/the-hiding-of-isaac",
-   "versions": [
-    {
-     "version": "2023-03-08",
-     "url": "https://github.com/olafurw/the-hiding-of-isaac/archive/refs/heads/main.zip"
-    }
-   ]
-  },
-  {
    "id": 1431987111,
    "popularity": 2,
    "updated": 1794759424,
@@ -2270,6 +2245,31 @@
     {
      "version": "2026-11-15",
      "url": "https://github.com/VitXV/OverwhelmedVoiceover/archive/refs/heads/master.zip"
+    }
+   ]
+  },
+  {
+   "id": 78008581,
+   "popularity": 2,
+   "updated": 1678288822,
+   "name": "the-hiding-of-isaac",
+   "author": "olafurw",
+   "description": "The Hiding of Isaac is a stealth focused mod for AB+. It's is very early development so do not expect a full fledged experience now. The general idea is to make a game mode where you sneak around the levels, bypass enemies, pick locks, backstab and stealth around enemies. Follow the mod on GitHub: https://github.com/olafurw/the-hiding-of-isaac",
+   "icon": null,
+   "categories": [
+    "bosses",
+    "items",
+    "skins"
+   ],
+   "lua": true,
+   "game": "afterbirth",
+   "tags": [],
+   "officialLatest": null,
+   "source": "github.com/olafurw/the-hiding-of-isaac",
+   "versions": [
+    {
+     "version": "2023-03-08",
+     "url": "https://github.com/olafurw/the-hiding-of-isaac/archive/refs/heads/main.zip"
     }
    ]
   },
@@ -3339,6 +3339,30 @@
    ]
   },
   {
+   "id": 814877301,
+   "popularity": 1,
+   "updated": 1767784589,
+   "name": "TBOI-Whats-That-Song-Mod",
+   "author": "AceHanded",
+   "description": "https://img.shields.io/github/stars/AceHanded/TBOI-Whats-That-Song-Mod?style=for-the-badge&logo=github&labelColor=black https://raw.githubusercontent.com/AceHanded/TBOI-Whats-That-Song-Mod/main/Images/ModShowcase.gif https://raw.githubusercontent.com/AceHanded/TBOI-Whats-That-Song-Mod/main/Images/ModShowcase2.gif https://raw.githubusercontent.com/AceHanded/TBOI-Whats-That-Song-Mod/main/Images/ModMenuShowcase.png [h1]Description[/h1] Have you ever wondered: \"Hey! What's that song that's currently playing actually called?\" Well, wonder no more, as I have the solution to your problem! This is a fairly simple mod that displays the name of the currently playing song, as it is in the official soundtrack. [h1]Associated Mods[/h1] NOTE: As of version 1.0.9, this mod automatically includes support for all soundtrack mods that function with Jukebox (Thank you ☢ Nato Potato ☢ for providing the nece",
+   "icon": "https://raw.githubusercontent.com/AceHanded/TBOI-Whats-That-Song-Mod/main/Images/ModShowcase.gif",
+   "categories": [
+    "fonts",
+    "sounds"
+   ],
+   "lua": true,
+   "game": "repentance",
+   "tags": [],
+   "officialLatest": null,
+   "source": "github.com/AceHanded/TBOI-Whats-That-Song-Mod",
+   "versions": [
+    {
+     "version": "2026-01-07",
+     "url": "https://github.com/AceHanded/TBOI-Whats-That-Song-Mod/archive/refs/heads/main.zip"
+    }
+   ]
+  },
+  {
    "id": 604273932,
    "popularity": 1,
    "updated": 1686277010,
@@ -3363,30 +3387,6 @@
     {
      "version": "1.8",
      "url": "https://github.com/imasheep1/AmpharosInTBOIMod/archive/refs/tags/v1.8.zip"
-    }
-   ]
-  },
-  {
-   "id": 814877301,
-   "popularity": 1,
-   "updated": 1767784589,
-   "name": "TBOI-Whats-That-Song-Mod",
-   "author": "AceHanded",
-   "description": "https://img.shields.io/github/stars/AceHanded/TBOI-Whats-That-Song-Mod?style=for-the-badge&logo=github&labelColor=black https://raw.githubusercontent.com/AceHanded/TBOI-Whats-That-Song-Mod/main/Images/ModShowcase.gif https://raw.githubusercontent.com/AceHanded/TBOI-Whats-That-Song-Mod/main/Images/ModShowcase2.gif https://raw.githubusercontent.com/AceHanded/TBOI-Whats-That-Song-Mod/main/Images/ModMenuShowcase.png [h1]Description[/h1] Have you ever wondered: \"Hey! What's that song that's currently playing actually called?\" Well, wonder no more, as I have the solution to your problem! This is a fairly simple mod that displays the name of the currently playing song, as it is in the official soundtrack. [h1]Associated Mods[/h1] NOTE: As of version 1.0.9, this mod automatically includes support for all soundtrack mods that function with Jukebox (Thank you ☢ Nato Potato ☢ for providing the nece",
-   "icon": "https://raw.githubusercontent.com/AceHanded/TBOI-Whats-That-Song-Mod/main/Images/ModShowcase.gif",
-   "categories": [
-    "fonts",
-    "sounds"
-   ],
-   "lua": true,
-   "game": "repentance",
-   "tags": [],
-   "officialLatest": null,
-   "source": "github.com/AceHanded/TBOI-Whats-That-Song-Mod",
-   "versions": [
-    {
-     "version": "2026-01-07",
-     "url": "https://github.com/AceHanded/TBOI-Whats-That-Song-Mod/archive/refs/heads/main.zip"
     }
    ]
   },
@@ -4474,30 +4474,6 @@
    ]
   },
   {
-   "id": 380823800,
-   "popularity": 0,
-   "updated": 1670551522,
-   "name": "Horse-Tranquilizer-mod",
-   "author": "CarsonVB",
-   "description": "Adds an item called Horse Tranquilizer to shop item pool and treasure room item pool, it makes all pills spawn as horse pills.",
-   "icon": null,
-   "categories": [
-    "items",
-    "skins"
-   ],
-   "lua": true,
-   "game": "repentance",
-   "tags": [],
-   "officialLatest": null,
-   "source": "github.com/CarsonVB/Horse-Tranquilizer-mod",
-   "versions": [
-    {
-     "version": "2022-12-09",
-     "url": "https://github.com/CarsonVB/Horse-Tranquilizer-mod/archive/refs/heads/master.zip"
-    }
-   ]
-  },
-  {
    "id": 392987527,
    "popularity": 0,
    "updated": 1628156702,
@@ -4519,6 +4495,30 @@
     {
      "version": "2021-08-05",
      "url": "https://github.com/kunsai-studio/RepentenceMod/archive/refs/heads/main.zip"
+    }
+   ]
+  },
+  {
+   "id": 380823800,
+   "popularity": 0,
+   "updated": 1670551522,
+   "name": "Horse-Tranquilizer-mod",
+   "author": "CarsonVB",
+   "description": "Adds an item called Horse Tranquilizer to shop item pool and treasure room item pool, it makes all pills spawn as horse pills.",
+   "icon": null,
+   "categories": [
+    "items",
+    "skins"
+   ],
+   "lua": true,
+   "game": "repentance",
+   "tags": [],
+   "officialLatest": null,
+   "source": "github.com/CarsonVB/Horse-Tranquilizer-mod",
+   "versions": [
+    {
+     "version": "2022-12-09",
+     "url": "https://github.com/CarsonVB/Horse-Tranquilizer-mod/archive/refs/heads/master.zip"
     }
    ]
   },
@@ -4673,6 +4673,30 @@
    ]
   },
   {
+   "id": 452715448,
+   "popularity": 0,
+   "updated": 1658700245,
+   "name": "seven-deadly-sins",
+   "author": "Panicrazia",
+   "description": "Mod for The Binding of Isaac Rebirth",
+   "icon": null,
+   "categories": [
+    "items",
+    "skins"
+   ],
+   "lua": true,
+   "game": "afterbirth",
+   "tags": [],
+   "officialLatest": null,
+   "source": "github.com/Panicrazia/seven-deadly-sins",
+   "versions": [
+    {
+     "version": "2022-07-24",
+     "url": "https://github.com/Panicrazia/seven-deadly-sins/archive/refs/heads/master.zip"
+    }
+   ]
+  },
+  {
    "id": 560565478,
    "popularity": 0,
    "updated": 1666929142,
@@ -4715,30 +4739,6 @@
     {
      "version": "mod-latest",
      "url": "https://github.com/Struck713/stats-for-isaac/releases/download/mod-latest/statsforisaac.zip"
-    }
-   ]
-  },
-  {
-   "id": 452715448,
-   "popularity": 0,
-   "updated": 1658700245,
-   "name": "seven-deadly-sins",
-   "author": "Panicrazia",
-   "description": "Mod for The Binding of Isaac Rebirth",
-   "icon": null,
-   "categories": [
-    "items",
-    "skins"
-   ],
-   "lua": true,
-   "game": "afterbirth",
-   "tags": [],
-   "officialLatest": null,
-   "source": "github.com/Panicrazia/seven-deadly-sins",
-   "versions": [
-    {
-     "version": "2022-07-24",
-     "url": "https://github.com/Panicrazia/seven-deadly-sins/archive/refs/heads/master.zip"
     }
    ]
   },
@@ -4841,27 +4841,6 @@
    ]
   },
   {
-   "id": 773505499,
-   "popularity": 0,
-   "updated": 1710708858,
-   "name": "InstantRestart",
-   "author": "Mateusz231",
-   "description": "Mod for The Binding Of Isaac Repentance",
-   "icon": null,
-   "categories": [],
-   "lua": true,
-   "game": "repentance",
-   "tags": [],
-   "officialLatest": null,
-   "source": "github.com/Mateusz231/InstantRestart",
-   "versions": [
-    {
-     "version": "2024-03-17",
-     "url": "https://github.com/Mateusz231/InstantRestart/archive/refs/heads/main.zip"
-    }
-   ]
-  },
-  {
    "id": 856378779,
    "popularity": 0,
    "updated": 1728814096,
@@ -4881,6 +4860,27 @@
     {
      "version": "2024-10-13",
      "url": "https://github.com/Mateusz231/Curse-of-the-champion-belt/archive/refs/heads/main.zip"
+    }
+   ]
+  },
+  {
+   "id": 773505499,
+   "popularity": 0,
+   "updated": 1710708858,
+   "name": "InstantRestart",
+   "author": "Mateusz231",
+   "description": "Mod for The Binding Of Isaac Repentance",
+   "icon": null,
+   "categories": [],
+   "lua": true,
+   "game": "repentance",
+   "tags": [],
+   "officialLatest": null,
+   "source": "github.com/Mateusz231/InstantRestart",
+   "versions": [
+    {
+     "version": "2024-03-17",
+     "url": "https://github.com/Mateusz231/InstantRestart/archive/refs/heads/main.zip"
     }
    ]
   },
@@ -5075,30 +5075,6 @@
    ]
   },
   {
-   "id": 835990946,
-   "popularity": 0,
-   "updated": 1722460190,
-   "name": "isaac_friend_mod",
-   "author": "machasins",
-   "description": "hi",
-   "icon": null,
-   "categories": [
-    "characters",
-    "skins"
-   ],
-   "lua": true,
-   "game": "repentance",
-   "tags": [],
-   "officialLatest": null,
-   "source": "github.com/machasins/isaac_friend_mod",
-   "versions": [
-    {
-     "version": "2024-07-31",
-     "url": "https://github.com/machasins/isaac_friend_mod/archive/refs/heads/main.zip"
-    }
-   ]
-  },
-  {
    "id": 789644205,
    "popularity": 0,
    "updated": 1755106365,
@@ -5167,6 +5143,30 @@
     {
      "version": "2026-11-16",
      "url": "https://github.com/gabrielgns/isaac_history_mod/archive/refs/heads/main.zip"
+    }
+   ]
+  },
+  {
+   "id": 835990946,
+   "popularity": 0,
+   "updated": 1722460190,
+   "name": "isaac_friend_mod",
+   "author": "machasins",
+   "description": "hi",
+   "icon": null,
+   "categories": [
+    "characters",
+    "skins"
+   ],
+   "lua": true,
+   "game": "repentance",
+   "tags": [],
+   "officialLatest": null,
+   "source": "github.com/machasins/isaac_friend_mod",
+   "versions": [
+    {
+     "version": "2024-07-31",
+     "url": "https://github.com/machasins/isaac_friend_mod/archive/refs/heads/main.zip"
     }
    ]
   },
@@ -5242,31 +5242,6 @@
    ]
   },
   {
-   "id": 949188514,
-   "popularity": 0,
-   "updated": 1742075551,
-   "name": "Isaac-Larl-Mod",
-   "author": "CarlSagan42Makerspace",
-   "description": "Troll mod for CarlSagan42",
-   "icon": null,
-   "categories": [
-    "items",
-    "skins",
-    "sounds"
-   ],
-   "lua": true,
-   "game": "repentance",
-   "tags": [],
-   "officialLatest": null,
-   "source": "github.com/CarlSagan42Makerspace/Isaac-Larl-Mod",
-   "versions": [
-    {
-     "version": "2025-03-15",
-     "url": "https://github.com/CarlSagan42Makerspace/Isaac-Larl-Mod/archive/refs/heads/main.zip"
-    }
-   ]
-  },
-  {
    "id": 1424551262,
    "popularity": 0,
    "updated": 1792339102,
@@ -5291,6 +5266,31 @@
     {
      "version": "1.0.0",
      "url": "https://github.com/AkiRosetta/isaac-zenith-mod/releases/download/v1.0.0/zenith.zip"
+    }
+   ]
+  },
+  {
+   "id": 949188514,
+   "popularity": 0,
+   "updated": 1742075551,
+   "name": "Isaac-Larl-Mod",
+   "author": "CarlSagan42Makerspace",
+   "description": "Troll mod for CarlSagan42",
+   "icon": null,
+   "categories": [
+    "items",
+    "skins",
+    "sounds"
+   ],
+   "lua": true,
+   "game": "repentance",
+   "tags": [],
+   "officialLatest": null,
+   "source": "github.com/CarlSagan42Makerspace/Isaac-Larl-Mod",
+   "versions": [
+    {
+     "version": "2025-03-15",
+     "url": "https://github.com/CarlSagan42Makerspace/Isaac-Larl-Mod/archive/refs/heads/main.zip"
     }
    ]
   },
@@ -5597,33 +5597,6 @@
    ]
   },
   {
-   "id": 886251632,
-   "popularity": 0,
-   "updated": 1731253569,
-   "name": "TBOI-Devil-Daggers-mod",
-   "author": "SgtBlackDeer",
-   "description": "I tried to recreate the game DEVIL DAGGERS in TBOI . You will find in this mod : A new challenge \"Devil Daggers\" that imitates the game. A new nameless(?) playable character and his tainted version. 2 items New enemies. Collecting gems will give you more firepower if you have one of the Devil Daggers items. For a good balance, gems needed for upgrades are divided by 2 when playing with the new character. This mod is not perfect but I tried my best to tribute this game I love (even if I suck at it). For the game stability, in the challenge at 259 seconds, only 1 Gigapede will appear as 150 Larry parts at the same time break the game. Items are compatible with the External Item Description mod. I would like to thank the Modding Of Isaac community that helped me fix some problems and the Devil Daggers wiki for the infos. Feel free to give me feedback or try to improve my mod. Enjoy. Every s",
-   "icon": null,
-   "categories": [
-    "bosses",
-    "characters",
-    "items",
-    "skins",
-    "sounds"
-   ],
-   "lua": true,
-   "game": "repentance",
-   "tags": [],
-   "officialLatest": null,
-   "source": "github.com/SgtBlackDeer/TBOI-Devil-Daggers-mod",
-   "versions": [
-    {
-     "version": "2024-11-10",
-     "url": "https://github.com/SgtBlackDeer/TBOI-Devil-Daggers-mod/archive/refs/heads/main.zip"
-    }
-   ]
-  },
-  {
    "id": 1026980062,
    "popularity": 0,
    "updated": 1756967776,
@@ -5645,6 +5618,33 @@
     {
      "version": "2025-09-04",
      "url": "https://github.com/iWasntHere/RepentancePlus-AP-Mod/archive/refs/heads/main.zip"
+    }
+   ]
+  },
+  {
+   "id": 886251632,
+   "popularity": 0,
+   "updated": 1795890809,
+   "name": "TBOI-Devil-Daggers-mod",
+   "author": "SgtBlackDeer",
+   "description": "I tried to recreate the game DEVIL DAGGERS in TBOI . You will find in this mod : A new challenge \"Devil Daggers\" that imitates the game. A new nameless(?) playable character and his tainted version. 2 items New enemies. Collecting gems will give you more firepower if you have one of the Devil Daggers items. For a good balance, gems needed for upgrades are divided by 2 when playing with the new character. This mod is not perfect but I tried my best to tribute this game I love (even if I suck at it). For the game stability, in the challenge at 259 seconds, only 1 Gigapede will appear as 150 Larry parts at the same time break the game. Items are compatible with the External Item Description mod. I would like to thank the Modding Of Isaac community that helped me fix some problems and the Devil Daggers wiki for the infos. Feel free to give me feedback or try to improve my mod. Enjoy. Every s",
+   "icon": null,
+   "categories": [
+    "bosses",
+    "characters",
+    "items",
+    "skins",
+    "sounds"
+   ],
+   "lua": true,
+   "game": "repentance",
+   "tags": [],
+   "officialLatest": null,
+   "source": "github.com/SgtBlackDeer/TBOI-Devil-Daggers-mod",
+   "versions": [
+    {
+     "version": "2026-11-28",
+     "url": "https://github.com/SgtBlackDeer/TBOI-Devil-Daggers-mod/archive/refs/heads/main.zip"
     }
    ]
   },
@@ -5870,6 +5870,33 @@
    ]
   },
   {
+   "id": 575935868,
+   "popularity": 0,
+   "updated": 1676142732,
+   "name": "MadokaTBOI",
+   "author": "Dangan2020",
+   "description": "[January 9th - Notes: FINALLY fixed the mod. I dunno what came over me to just give it up but it should be functional again now. I still need some ideas to make the character more unique, any ideas are welcome to send in the suggestion thread!] Never seen anyone else doing a Madoka Magica mod (aside from the soundtrack mod by PixelDemise, only has up to AB+, no repentance music) so I thought I'd try to make one. This is my first time ever making mods for TBOI, any feedback is welcome. (I might make this open source for everyone's contribution) Madoka's stats: 2 Red Hearts 0.80 Speed 3.00 Tears 2.00 Damage 6.60 Range 1.00 Shot Speed 1 Luck Starts with Cupid's Arrow, Epiphora (temporary starting items, might change them in a future update) & Hierophant Tarot Card. Tainted Madoka's stats (might revamp the look to have a more edgier/darker look in a future update): 4 Hearts 1.00 Speed 2.31 T",
+   "icon": null,
+   "categories": [
+    "bosses",
+    "characters",
+    "items",
+    "skins",
+    "sounds"
+   ],
+   "lua": true,
+   "game": "repentance",
+   "tags": [],
+   "officialLatest": null,
+   "source": "github.com/Dangan2020/MadokaTBOI",
+   "versions": [
+    {
+     "version": "2023-02-11",
+     "url": "https://github.com/Dangan2020/MadokaTBOI/archive/refs/heads/main.zip"
+    }
+   ]
+  },
+  {
    "id": 988511501,
    "popularity": 0,
    "updated": 1747933079,
@@ -5914,33 +5941,6 @@
     {
      "version": "2026-09-20",
      "url": "https://github.com/Drarkyel/champion_overhaul/archive/refs/heads/main.zip"
-    }
-   ]
-  },
-  {
-   "id": 575935868,
-   "popularity": 0,
-   "updated": 1676142732,
-   "name": "MadokaTBOI",
-   "author": "Dangan2020",
-   "description": "[January 9th - Notes: FINALLY fixed the mod. I dunno what came over me to just give it up but it should be functional again now. I still need some ideas to make the character more unique, any ideas are welcome to send in the suggestion thread!] Never seen anyone else doing a Madoka Magica mod (aside from the soundtrack mod by PixelDemise, only has up to AB+, no repentance music) so I thought I'd try to make one. This is my first time ever making mods for TBOI, any feedback is welcome. (I might make this open source for everyone's contribution) Madoka's stats: 2 Red Hearts 0.80 Speed 3.00 Tears 2.00 Damage 6.60 Range 1.00 Shot Speed 1 Luck Starts with Cupid's Arrow, Epiphora (temporary starting items, might change them in a future update) & Hierophant Tarot Card. Tainted Madoka's stats (might revamp the look to have a more edgier/darker look in a future update): 4 Hearts 1.00 Speed 2.31 T",
-   "icon": null,
-   "categories": [
-    "bosses",
-    "characters",
-    "items",
-    "skins",
-    "sounds"
-   ],
-   "lua": true,
-   "game": "repentance",
-   "tags": [],
-   "officialLatest": null,
-   "source": "github.com/Dangan2020/MadokaTBOI",
-   "versions": [
-    {
-     "version": "2023-02-11",
-     "url": "https://github.com/Dangan2020/MadokaTBOI/archive/refs/heads/main.zip"
     }
    ]
   },
@@ -6042,6 +6042,27 @@
    ]
   },
   {
+   "id": 386939117,
+   "popularity": 0,
+   "updated": 1626527100,
+   "name": "red-key-run",
+   "author": "Anubioz",
+   "description": "The Binding of Isaac Repentance - Mod Request for unspunreality",
+   "icon": null,
+   "categories": [],
+   "lua": true,
+   "game": "repentance",
+   "tags": [],
+   "officialLatest": null,
+   "source": "github.com/Anubioz/red-key-run",
+   "versions": [
+    {
+     "version": "2021-07-17",
+     "url": "https://github.com/Anubioz/red-key-run/archive/refs/heads/master.zip"
+    }
+   ]
+  },
+  {
    "id": 955346502,
    "popularity": 0,
    "updated": 1760080522,
@@ -6085,27 +6106,6 @@
     {
      "version": "0.1",
      "url": "https://github.com/Overvault-64/TBOI-Highlight-Player/releases/download/0.1/highlight-player.zip"
-    }
-   ]
-  },
-  {
-   "id": 386939117,
-   "popularity": 0,
-   "updated": 1626527100,
-   "name": "red-key-run",
-   "author": "Anubioz",
-   "description": "The Binding of Isaac Repentance - Mod Request for unspunreality",
-   "icon": null,
-   "categories": [],
-   "lua": true,
-   "game": "repentance",
-   "tags": [],
-   "officialLatest": null,
-   "source": "github.com/Anubioz/red-key-run",
-   "versions": [
-    {
-     "version": "2021-07-17",
-     "url": "https://github.com/Anubioz/red-key-run/archive/refs/heads/master.zip"
     }
    ]
   },
@@ -6255,6 +6255,31 @@
    ]
   },
   {
+   "id": 926111019,
+   "popularity": 0,
+   "updated": 1795491600,
+   "name": "Shattered_BOI_Mod",
+   "author": "oliversteed",
+   "description": "Your spirit has been broken. IMPORTANT - Requires Repentogon to be installed The Shattered is a brand new modded character that comes with a normal and tainted variant. This also adds a brand new secret room item, the Shattered D6, that the normal Shattered starts with. Reroll items into a number of random pickups proportional to the quality of the item. The more you use it, the better it gets... There are a handful of items that are the exception to this, that will instead shatter into unique, predetermined pickups. This list of synergies is as follows: D6 - Spawns 3 dice shards D20 - Spawns 3 dice shards Diplopia - Spawns 2 Jera runes Magic Skin - Spawns 2 reverse lovers cards Blank Card - Spawns 3 ? cards Red Key - Spawns 6 cracked keys Mama Mega - Spawns 3 giga bombs The Clicker - Spawns 2 random character souls Midas's Touch - Spawns anywhere from 1 to 20 pennies The new character \"",
+   "icon": null,
+   "categories": [
+    "characters",
+    "items",
+    "skins"
+   ],
+   "lua": true,
+   "game": "repentance",
+   "tags": [],
+   "officialLatest": null,
+   "source": "github.com/oliversteed/Shattered_BOI_Mod",
+   "versions": [
+    {
+     "version": "2026-11-24",
+     "url": "https://github.com/oliversteed/Shattered_BOI_Mod/archive/refs/heads/master.zip"
+    }
+   ]
+  },
+  {
    "id": 755549044,
    "popularity": 0,
    "updated": 1707662476,
@@ -6278,31 +6303,6 @@
     {
      "version": "2024-02-11",
      "url": "https://github.com/luizfchiconato/isaac-accurate-forgotten/archive/refs/heads/master.zip"
-    }
-   ]
-  },
-  {
-   "id": 926111019,
-   "popularity": 0,
-   "updated": 1795491600,
-   "name": "Shattered_BOI_Mod",
-   "author": "oliversteed",
-   "description": "Your spirit has been broken. IMPORTANT - Requires Repentogon to be installed The Shattered is a brand new modded character that comes with a normal and tainted variant. This also adds a brand new secret room item, the Shattered D6, that the normal Shattered starts with. Reroll items into a number of random pickups proportional to the quality of the item. The more you use it, the better it gets... There are a handful of items that are the exception to this, that will instead shatter into unique, predetermined pickups. This list of synergies is as follows: D6 - Spawns 3 dice shards D20 - Spawns 3 dice shards Diplopia - Spawns 2 Jera runes Magic Skin - Spawns 2 reverse lovers cards Blank Card - Spawns 3 ? cards Red Key - Spawns 6 cracked keys Mama Mega - Spawns 3 giga bombs The Clicker - Spawns 2 random character souls Midas's Touch - Spawns anywhere from 1 to 20 pennies The new character \"",
-   "icon": null,
-   "categories": [
-    "characters",
-    "items",
-    "skins"
-   ],
-   "lua": true,
-   "game": "repentance",
-   "tags": [],
-   "officialLatest": null,
-   "source": "github.com/oliversteed/Shattered_BOI_Mod",
-   "versions": [
-    {
-     "version": "2026-11-24",
-     "url": "https://github.com/oliversteed/Shattered_BOI_Mod/archive/refs/heads/master.zip"
     }
    ]
   },
@@ -6478,31 +6478,6 @@
    ]
   },
   {
-   "id": 926729779,
-   "popularity": 0,
-   "updated": 1772058850,
-   "name": "Project-Burning-King-TBoI-Repentence-Mod-",
-   "author": "ilire0",
-   "description": "A \"The Binding of Isaac: Repentence\" Mod (Beta in Workshop)",
-   "icon": null,
-   "categories": [
-    "characters",
-    "items",
-    "skins"
-   ],
-   "lua": true,
-   "game": "repentance",
-   "tags": [],
-   "officialLatest": null,
-   "source": "github.com/ilire0/Project-Burning-King-TBoI-Repentence-Mod-",
-   "versions": [
-    {
-     "version": "2026-02-25",
-     "url": "https://github.com/ilire0/Project-Burning-King-TBoI-Repentence-Mod-/archive/refs/heads/main.zip"
-    }
-   ]
-  },
-  {
    "id": 326602118,
    "popularity": 0,
    "updated": 1619944898,
@@ -6525,6 +6500,31 @@
     {
      "version": "2021-05-02",
      "url": "https://github.com/Kalightortaio/Isaac-Reforged/archive/refs/heads/main.zip"
+    }
+   ]
+  },
+  {
+   "id": 926729779,
+   "popularity": 0,
+   "updated": 1772058850,
+   "name": "Project-Burning-King-TBoI-Repentence-Mod-",
+   "author": "ilire0",
+   "description": "A \"The Binding of Isaac: Repentence\" Mod (Beta in Workshop)",
+   "icon": null,
+   "categories": [
+    "characters",
+    "items",
+    "skins"
+   ],
+   "lua": true,
+   "game": "repentance",
+   "tags": [],
+   "officialLatest": null,
+   "source": "github.com/ilire0/Project-Burning-King-TBoI-Repentence-Mod-",
+   "versions": [
+    {
+     "version": "2026-02-25",
+     "url": "https://github.com/ilire0/Project-Burning-King-TBoI-Repentence-Mod-/archive/refs/heads/main.zip"
     }
    ]
   },
@@ -6555,6 +6555,27 @@
    ]
   },
   {
+   "id": 177510427,
+   "popularity": 0,
+   "updated": 1553570289,
+   "name": "Reroll-Dice-Expire-Mod",
+   "author": "QuinnArthurBaker",
+   "description": "Think the D Infinity is too strong? Want your D4 runs to be even more chaotic?? This mod adds a sense of impermanence to the D4, D100, and DInfinity. Every reroll has a 10% chance to remove the die, leaving you stuck with your latest reroll. For the D Infinity, this only occurs when it imitates the D4 or D100.",
+   "icon": null,
+   "categories": [],
+   "lua": true,
+   "game": "afterbirth",
+   "tags": [],
+   "officialLatest": null,
+   "source": "github.com/QuinnArthurBaker/Reroll-Dice-Expire-Mod",
+   "versions": [
+    {
+     "version": "2019-03-26",
+     "url": "https://github.com/QuinnArthurBaker/Reroll-Dice-Expire-Mod/archive/refs/heads/master.zip"
+    }
+   ]
+  },
+  {
    "id": 512561508,
    "popularity": 0,
    "updated": 1657499804,
@@ -6577,27 +6598,6 @@
     {
      "version": "2022-07-11",
      "url": "https://github.com/Barnold8/Cains-voyage/archive/refs/heads/main.zip"
-    }
-   ]
-  },
-  {
-   "id": 177510427,
-   "popularity": 0,
-   "updated": 1553570289,
-   "name": "Reroll-Dice-Expire-Mod",
-   "author": "QuinnArthurBaker",
-   "description": "Think the D Infinity is too strong? Want your D4 runs to be even more chaotic?? This mod adds a sense of impermanence to the D4, D100, and DInfinity. Every reroll has a 10% chance to remove the die, leaving you stuck with your latest reroll. For the D Infinity, this only occurs when it imitates the D4 or D100.",
-   "icon": null,
-   "categories": [],
-   "lua": true,
-   "game": "afterbirth",
-   "tags": [],
-   "officialLatest": null,
-   "source": "github.com/QuinnArthurBaker/Reroll-Dice-Expire-Mod",
-   "versions": [
-    {
-     "version": "2019-03-26",
-     "url": "https://github.com/QuinnArthurBaker/Reroll-Dice-Expire-Mod/archive/refs/heads/master.zip"
     }
    ]
   },
@@ -6628,30 +6628,6 @@
    ]
   },
   {
-   "id": 742601965,
-   "popularity": 0,
-   "updated": 1708103801,
-   "name": "noMoreDailies",
-   "author": "ybbat",
-   "description": "REQUIRES REPENTOGON Adds new triggers for the achievements usually requiring daily runs. Cracked Crown requires a regular 5 win streak. Broken Modem requires 7 total victories. Dedication requires 31 total runs. The items can still be unlocked via regular means. Alternative unlock methods (selectable using modconfigmenu): Regular streak/wins/runs -> Random character streak/wins/runs Total runs for dedication -> # total achievements unlocked All numbers can also be tweaked using modconfigmenu",
-   "icon": null,
-   "categories": [
-    "characters",
-    "items"
-   ],
-   "lua": true,
-   "game": "repentance",
-   "tags": [],
-   "officialLatest": null,
-   "source": "github.com/ybbat/noMoreDailies",
-   "versions": [
-    {
-     "version": "2024-02-16",
-     "url": "https://github.com/ybbat/noMoreDailies/archive/refs/heads/main.zip"
-    }
-   ]
-  },
-  {
    "id": 1031682878,
    "popularity": 0,
    "updated": 1755077073,
@@ -6677,13 +6653,37 @@
    ]
   },
   {
+   "id": 742601965,
+   "popularity": 0,
+   "updated": 1708103801,
+   "name": "noMoreDailies",
+   "author": "ybbat",
+   "description": "REQUIRES REPENTOGON Adds new triggers for the achievements usually requiring daily runs. Cracked Crown requires a regular 5 win streak. Broken Modem requires 7 total victories. Dedication requires 31 total runs. The items can still be unlocked via regular means. Alternative unlock methods (selectable using modconfigmenu): Regular streak/wins/runs -> Random character streak/wins/runs Total runs for dedication -> # total achievements unlocked All numbers can also be tweaked using modconfigmenu",
+   "icon": null,
+   "categories": [
+    "characters",
+    "items"
+   ],
+   "lua": true,
+   "game": "repentance",
+   "tags": [],
+   "officialLatest": null,
+   "source": "github.com/ybbat/noMoreDailies",
+   "versions": [
+    {
+     "version": "2024-02-16",
+     "url": "https://github.com/ybbat/noMoreDailies/archive/refs/heads/main.zip"
+    }
+   ]
+  },
+  {
    "id": 370405019,
    "popularity": 0,
    "updated": 1663096769,
    "name": "isaac-overcome-curses",
    "author": "TheGor1lla",
    "description": "[h1] Overcome Curses [/h1] Simple mod that deactives curses (minus Labyrinth, because you know...) once the floor boss is killed. [h2] Now configurable! [/h2] Overcome Curses now supports !! Mod Config Menu Pure If you are a fan of using the debug menu, you can also configure the mod that way, simply check it out by typing: overcome help [h2] If you have Feedback or feature requests, feel free to contact me! [/h2]",
-   "icon": null,
+   "icon": "https://raw.githubusercontent.com/TheGor1lla/isaac-overcome-curses/main/OvercomeCurses.png",
    "categories": [
     "bosses",
     "tools"
@@ -6781,7 +6781,7 @@
    "name": "Isaac-Ultra-Dark-Mode",
    "author": "NullifiedUser",
    "description": "Changes all the main menu graphics to be more darker your eyes will thank you. [h1] Features [/h1] Makes all the menu graphics darker Intro movie has also been changed Stops you getting blind [h1] List Below of mods that need to have a patch manually installed [/h1] Scroll down if you need help on how to as i have the files included. Note you still need the original mod. [h2] Manual Install Yes / No [REP+] Unintrusive Pause Menu Yes Yet Another Portraits Mod Yes Visible Challenge Unlocks No Wider Mods Menu No 100% Accurate Character Select No [/h2] The mods tagged no mean you just have to be subscribed on steam nothing else The mods tagged yes means you need to drag and drop a folder below is a step by step If you need help feel free to message. I will make a short video and add it here at somepoint. Step 1. Go to C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Binding of Isaac Rebirth",
-   "icon": null,
+   "icon": "https://github.com/NullifiedUser/Isaac-Ultra-Dark-Mode/blob/main/Screenshots/Main%20Menu.png",
    "categories": [
     "characters",
     "skins"
@@ -6828,29 +6828,6 @@
    ]
   },
   {
-   "id": 857002781,
-   "popularity": 0,
-   "updated": 1762076994,
-   "name": "reversed-emperor-buff",
-   "author": "Adamo2499",
-   "description": "Mod for The Binding of Isaac: Repentance which buffs Emperor? card",
-   "icon": null,
-   "categories": [
-    "items"
-   ],
-   "lua": false,
-   "game": "repentance",
-   "tags": [],
-   "officialLatest": null,
-   "source": "github.com/Adamo2499/reversed-emperor-buff",
-   "versions": [
-    {
-     "version": "2025-11-02",
-     "url": "https://github.com/Adamo2499/reversed-emperor-buff/archive/refs/heads/main.zip"
-    }
-   ]
-  },
-  {
    "id": 304688812,
    "popularity": 0,
    "updated": 1602871249,
@@ -6873,6 +6850,29 @@
     {
      "version": "2020-10-16",
      "url": "https://github.com/MtKuma/The_Ancient/archive/refs/heads/main.zip"
+    }
+   ]
+  },
+  {
+   "id": 857002781,
+   "popularity": 0,
+   "updated": 1762076994,
+   "name": "reversed-emperor-buff",
+   "author": "Adamo2499",
+   "description": "Mod for The Binding of Isaac: Repentance which buffs Emperor? card",
+   "icon": null,
+   "categories": [
+    "items"
+   ],
+   "lua": false,
+   "game": "repentance",
+   "tags": [],
+   "officialLatest": null,
+   "source": "github.com/Adamo2499/reversed-emperor-buff",
+   "versions": [
+    {
+     "version": "2025-11-02",
+     "url": "https://github.com/Adamo2499/reversed-emperor-buff/archive/refs/heads/main.zip"
     }
    ]
   },
@@ -7349,7 +7349,7 @@
    "name": "infinite-crafting-bag",
    "author": "Luizoka",
    "description": "Store unlimited crafting ingredients with Tainted Cain and decide what to craft whenever you want! Browse available recipes, search for items, filter by quality and unlock status, and select your desired item before crafting. **Requirements:** The Binding of Isaac: Repentance+ and REPENTOGON.",
-   "icon": null,
+   "icon": "https://raw.githubusercontent.com/Luizoka/infinite-crafting-bag/main/docs/screenshots/interface.png",
    "categories": [
     "items"
    ],
@@ -7555,6 +7555,29 @@
    ]
   },
   {
+   "id": 227479143,
+   "popularity": 0,
+   "updated": 1576431999,
+   "name": "Disable-Greed-Button",
+   "author": "Jenuma",
+   "description": "--==Description==-- This mod disables and disarms the arena Greed button in Greed mode that starts and stops the waves until the room is clear. This effectively means once you press the button, you have to complete all 8/9 waves (or both boss waves) uninterrupted, but the button will no longer harm you if you accidentally step on it while fighting. Works for both Greed and Greedier modes. The Lost will also not incur a reward penalty for hovering over the button. I made this because I've been playing a lot of Greedier mode lately and I got tired of getting hurt immediately after starting a wave, or trying to shoot past a room full of stonies while also kiting the spiked button. If you're the kind of player that never pauses in Greed mode, this is the mod for you. --==Compatibility==-- This mod should work with any other mods that don't: - Alter the state of the Greed button - Add additio",
+   "icon": null,
+   "categories": [
+    "bosses"
+   ],
+   "lua": true,
+   "game": "afterbirth",
+   "tags": [],
+   "officialLatest": null,
+   "source": "github.com/Jenuma/Disable-Greed-Button",
+   "versions": [
+    {
+     "version": "2019-12-15",
+     "url": "https://github.com/Jenuma/Disable-Greed-Button/archive/refs/heads/master.zip"
+    }
+   ]
+  },
+  {
    "id": 520189910,
    "popularity": 0,
    "updated": 1660788189,
@@ -7579,29 +7602,6 @@
    ]
   },
   {
-   "id": 227479143,
-   "popularity": 0,
-   "updated": 1576431999,
-   "name": "Disable-Greed-Button",
-   "author": "Jenuma",
-   "description": "--==Description==-- This mod disables and disarms the arena Greed button in Greed mode that starts and stops the waves until the room is clear. This effectively means once you press the button, you have to complete all 8/9 waves (or both boss waves) uninterrupted, but the button will no longer harm you if you accidentally step on it while fighting. Works for both Greed and Greedier modes. The Lost will also not incur a reward penalty for hovering over the button. I made this because I've been playing a lot of Greedier mode lately and I got tired of getting hurt immediately after starting a wave, or trying to shoot past a room full of stonies while also kiting the spiked button. If you're the kind of player that never pauses in Greed mode, this is the mod for you. --==Compatibility==-- This mod should work with any other mods that don't: - Alter the state of the Greed button - Add additio",
-   "icon": null,
-   "categories": [
-    "bosses"
-   ],
-   "lua": true,
-   "game": "afterbirth",
-   "tags": [],
-   "officialLatest": null,
-   "source": "github.com/Jenuma/Disable-Greed-Button",
-   "versions": [
-    {
-     "version": "2019-12-15",
-     "url": "https://github.com/Jenuma/Disable-Greed-Button/archive/refs/heads/master.zip"
-    }
-   ]
-  },
-  {
    "id": 713532900,
    "popularity": 0,
    "updated": 1698955775,
@@ -7619,27 +7619,6 @@
     {
      "version": "2023-11-02",
      "url": "https://github.com/jlvpineiro/Faster-Peaceful-Placenta/archive/refs/heads/main.zip"
-    }
-   ]
-  },
-  {
-   "id": 1345479744,
-   "popularity": 0,
-   "updated": 1794328875,
-   "name": "binding-of-the-butt",
-   "author": "lucithedevil",
-   "description": "A Binding of Isaac mod that syncs in-game events with Intiface / Buttplug devices.",
-   "icon": null,
-   "categories": [],
-   "lua": true,
-   "game": "repentance",
-   "tags": [],
-   "officialLatest": "0.2.5",
-   "source": "github.com/lucithedevil/binding-of-the-butt",
-   "versions": [
-    {
-     "version": "0.2.5",
-     "url": "https://github.com/lucithedevil/binding-of-the-butt/releases/download/v0.2.5/Binding.of.the.Butt.zip"
     }
    ]
   },
@@ -7666,6 +7645,27 @@
     {
      "version": "1.2",
      "url": "https://github.com/AnonUserGuy/cat_guy/releases/download/v1.2/cat_guy.zip"
+    }
+   ]
+  },
+  {
+   "id": 1345479744,
+   "popularity": 0,
+   "updated": 1794328875,
+   "name": "binding-of-the-butt",
+   "author": "lucithedevil",
+   "description": "A Binding of Isaac mod that syncs in-game events with Intiface / Buttplug devices.",
+   "icon": null,
+   "categories": [],
+   "lua": true,
+   "game": "repentance",
+   "tags": [],
+   "officialLatest": "0.2.5",
+   "source": "github.com/lucithedevil/binding-of-the-butt",
+   "versions": [
+    {
+     "version": "0.2.5",
+     "url": "https://github.com/lucithedevil/binding-of-the-butt/releases/download/v0.2.5/Binding.of.the.Butt.zip"
     }
    ]
   },
@@ -7861,6 +7861,29 @@
    ]
   },
   {
+   "id": 379571810,
+   "popularity": 0,
+   "updated": 1624446531,
+   "name": "empty-room-esau",
+   "author": "jiftoo",
+   "description": "Esau becomes friendly when in a room with no enemies. Mod config menu and additional functionality included! This mod allows you to: Tweak how Esau behaves in hostile rooms. This includes: Buddy (Friendly) mode Ally (Helpful) mode with custom AI Annoying (Dark side) mode, where Esau deals less damage to enemies and still attacks you Turn on invulnerability to Esau while in ghost form Make Esau not charge you when friendly (took the most time to implement tbh :D) Notes: I have only tested this with Dark Shesau mod enabled All features but Ghost form immunity and Charmed mode are sorta buggy. Bugs include: Esau disappearing when leaving room, Esau being harmless to Jacob when he should not, Esau spawning in the starting room of Basement II onwards immediately. Here is project's Github because why not.",
+   "icon": null,
+   "categories": [
+    "bosses"
+   ],
+   "lua": true,
+   "game": "repentance",
+   "tags": [],
+   "officialLatest": "1.1",
+   "source": "github.com/jiftoo/empty-room-esau",
+   "versions": [
+    {
+     "version": "1.1",
+     "url": "https://github.com/jiftoo/empty-room-esau/archive/refs/tags/1.1.zip"
+    }
+   ]
+  },
+  {
    "id": 1457105525,
    "popularity": 0,
    "updated": 1794606056,
@@ -7886,29 +7909,6 @@
     {
      "version": "2026-11-13",
      "url": "https://github.com/witherisafk/LazyMattCam/archive/refs/heads/main.zip"
-    }
-   ]
-  },
-  {
-   "id": 379571810,
-   "popularity": 0,
-   "updated": 1624446531,
-   "name": "empty-room-esau",
-   "author": "jiftoo",
-   "description": "Esau becomes friendly when in a room with no enemies. Mod config menu and additional functionality included! This mod allows you to: Tweak how Esau behaves in hostile rooms. This includes: Buddy (Friendly) mode Ally (Helpful) mode with custom AI Annoying (Dark side) mode, where Esau deals less damage to enemies and still attacks you Turn on invulnerability to Esau while in ghost form Make Esau not charge you when friendly (took the most time to implement tbh :D) Notes: I have only tested this with Dark Shesau mod enabled All features but Ghost form immunity and Charmed mode are sorta buggy. Bugs include: Esau disappearing when leaving room, Esau being harmless to Jacob when he should not, Esau spawning in the starting room of Basement II onwards immediately. Here is project's Github because why not.",
-   "icon": null,
-   "categories": [
-    "bosses"
-   ],
-   "lua": true,
-   "game": "repentance",
-   "tags": [],
-   "officialLatest": "1.1",
-   "source": "github.com/jiftoo/empty-room-esau",
-   "versions": [
-    {
-     "version": "1.1",
-     "url": "https://github.com/jiftoo/empty-room-esau/archive/refs/tags/1.1.zip"
     }
    ]
   },
@@ -8161,7 +8161,7 @@
   {
    "id": 1404104784,
    "popularity": 0,
-   "updated": 1795883182,
+   "updated": 1795887793,
    "name": "GoodTripPlus",
    "author": "Jamlet-T",
    "description": "[h1]GoodTripPlus[/h1] 将 GoodTrip 融合进右上角的 MiniMAPI 小地图！ 直接在小地图上选择房间并传送，在保留 GoodTrip 经典功能的同时，加入更多地图信息显示、实用功能与 Bug 修复。 [h2]主要功能[/h2] 在 MiniMAPI 小地图上直接选择并传送至房间 支持传送至未探索房间 标记 Depths II 的 Tinted Skull 标记 Mines II 的 Yellow Rail Button 支持为传送设置时间惩罚 [h2]传送设置[/h2] 默认使用相邻房间模式；也可选择仅传送至已探索房间 任意房间模式允许任意时刻传送至地图上任何可选房间，极大破坏游戏平衡，请谨慎启用。此模式绕过战斗、解锁和连通等限制，不消耗钥匙、金币或刺门生命费用，也不补时间 计时补偿与准入独立：有可步行路线时按距离与移速补时间，无路线则不补时间，不会因此阻止传送 配置说明随所选传送模式实时切换 [h2]默认配置与菜单[/h2] 隐藏房候选标记、候选门框及迷失诅咒下候选门框默认关闭；需要时请在“房间标记”中开启 候选门框不透明度默认 50%；相邻房门自动消耗钥匙／金币开门传送默认开启 初始房间高亮出厂默认开启；已有 MCM／MiniMAPI 保存设置保持不变 配置菜单按功能分组，“禁止传送”集中放置诅咒房及两类奖励门开关 [h2]MiniMAPI 兼容[/h2] 兼容 MiniMAPI 的地图显示功能，包括： 战斗时隐藏地图 高亮初始房间 高亮最远房间 显示各房间到当前房间的距离 [h2]新增功能[/h2] 集成 Lazy Delver 的隐藏房候选位置标记 在房间中显示隐藏房候选门框，支持狗牙线索，以及化石寄居骷髅／等等，啥？／肆意践踏／肥圆虫／背摔／敌手／大乞丐宝／287.0.0／鸟肥笼／The Cage／Chimera／棕色 Mega Fatty／The Pile／Wait What? 魂火的岩波判定；妈咪炸弹和超级豆子也可排除假候选 候选星号和门框随探索、藏宝图／世界牌及公开的房间图标更新；门框可在 Mod Config Menu ",
@@ -8971,7 +8971,7 @@
   {
    "id": 1312199659,
    "popularity": 0,
-   "updated": 1795808177,
+   "updated": 1795890471,
    "name": "character-enhance",
    "author": "noahhhi",
    "description": "[h1]Character Enhance[/h1] Independently configurable enhancements for Tainted Lost, Tainted Eden, Bethany, Esau Jr., and familiar-capacity protection. Requires Repentance+ 1.9.7.15; this is the only tested game version. Other versions are unverified. REPENTOGON is not required. [h1]角色增强[/h1] 为里游魂、里伊甸、伯大尼、小以扫及跟班容量保护提供可独立开关的增强功能。需要《忏悔+》1.9.7.15，且仅测试该游戏版本；其他版本尚未验证。不需要 REPENTOGON。 Supports English and Simplified Chinese Mod Config Menu labels. / 支持英文与简体中文 Mod Config Menu。 Source code / 源码",
@@ -9162,7 +9162,7 @@
   {
    "id": 868647943,
    "popularity": 3,
-   "updated": 1795770055,
+   "updated": 1795918731,
    "name": "Edith-Rebuilt",
    "author": "Edith-Rebuilt",
    "description": "[h1] WARNING: THIS MOD REQUIRES REPENTOGON TO WORK [/h1] [h2] A whole rework and expansion of the cut classic from Antibirth: Edith [/h2] Edith: Rebuilt is a mod that brings back Edith, the cut character from Antibirth, with a complete rework that resembles the classic Antibirth gameplay style, a full set of unlocks, and a Tainted counterpart [h3] Main Features [/h3] Reworked gameplay: Enjoy a refined character experience, without feeling too different from Antibirth's experience Over 25 unlocks: Over 15 items, 4 trinkets, 2 challenges, and more, including an unlock method even for Edith and a Tainted counterpart [h3] Rebuilt Edith: [/h3] Controled jump: Now Edith's jump is controlled by a button instead of being automatic, giving her more control Two types of stomps: Protect yourself with defensive stomps (by holding the jump button) and counterattack with classic ofensive stomps Salt t",
@@ -9529,27 +9529,6 @@
    ]
   },
   {
-   "id": 487520839,
-   "popularity": 0,
-   "updated": 1651405011,
-   "name": "silent_dog_tooth_mod",
-   "author": "ventusfortis",
-   "description": null,
-   "icon": null,
-   "categories": [],
-   "lua": true,
-   "game": "repentance",
-   "tags": [],
-   "officialLatest": null,
-   "source": "github.com/ventusfortis/silent_dog_tooth_mod",
-   "versions": [
-    {
-     "version": "2022-05-01",
-     "url": "https://github.com/ventusfortis/silent_dog_tooth_mod/archive/refs/heads/main.zip"
-    }
-   ]
-  },
-  {
    "id": 988957237,
    "popularity": 0,
    "updated": 1747996462,
@@ -9570,6 +9549,27 @@
     {
      "version": "2025-05-23",
      "url": "https://github.com/StormAxs/TBOI-Instant_respawn_with_omoriSOMETHING_jumpscare/archive/refs/heads/master.zip"
+    }
+   ]
+  },
+  {
+   "id": 487520839,
+   "popularity": 0,
+   "updated": 1651405011,
+   "name": "silent_dog_tooth_mod",
+   "author": "ventusfortis",
+   "description": null,
+   "icon": null,
+   "categories": [],
+   "lua": true,
+   "game": "repentance",
+   "tags": [],
+   "officialLatest": null,
+   "source": "github.com/ventusfortis/silent_dog_tooth_mod",
+   "versions": [
+    {
+     "version": "2022-05-01",
+     "url": "https://github.com/ventusfortis/silent_dog_tooth_mod/archive/refs/heads/main.zip"
     }
    ]
   },
@@ -9696,32 +9696,6 @@
    ]
   },
   {
-   "id": 89935332,
-   "popularity": 0,
-   "updated": 1495384555,
-   "name": "sucker_gun",
-   "author": "Malo-T",
-   "description": null,
-   "icon": null,
-   "categories": [
-    "bosses",
-    "items",
-    "skins",
-    "sounds"
-   ],
-   "lua": true,
-   "game": "repentance",
-   "tags": [],
-   "officialLatest": null,
-   "source": "github.com/Malo-T/sucker_gun",
-   "versions": [
-    {
-     "version": "2017-05-21",
-     "url": "https://github.com/Malo-T/sucker_gun/archive/refs/heads/master.zip"
-    }
-   ]
-  },
-  {
    "id": 596145843,
    "popularity": 0,
    "updated": 1710183435,
@@ -9792,6 +9766,32 @@
     {
      "version": "2022-08-08",
      "url": "https://github.com/An-Annoying-Cat/tboi-red/archive/refs/heads/main.zip"
+    }
+   ]
+  },
+  {
+   "id": 89935332,
+   "popularity": 0,
+   "updated": 1495384555,
+   "name": "sucker_gun",
+   "author": "Malo-T",
+   "description": null,
+   "icon": null,
+   "categories": [
+    "bosses",
+    "items",
+    "skins",
+    "sounds"
+   ],
+   "lua": true,
+   "game": "repentance",
+   "tags": [],
+   "officialLatest": null,
+   "source": "github.com/Malo-T/sucker_gun",
+   "versions": [
+    {
+     "version": "2017-05-21",
+     "url": "https://github.com/Malo-T/sucker_gun/archive/refs/heads/master.zip"
     }
    ]
   },
@@ -10364,6 +10364,201 @@
     {
      "version": "2026-01-11",
      "url": "https://gamebanana.com/dl/1600456"
+    }
+   ]
+  },
+  {
+   "id": 200607383,
+   "popularity": 12,
+   "updated": 1752695246,
+   "name": "carteira de trabalho over chaos card",
+   "author": "sudavan",
+   "description": "GET A J*BBB!! um grande abraço para Kayhos, que me pediu para fzer esse mod :D",
+   "icon": "https://images.gamebanana.com/img/ss/mods/220-90_6878011149754.jpg",
+   "categories": [
+    "items",
+    "skins"
+   ],
+   "lua": false,
+   "game": "repentance",
+   "tags": [],
+   "officialLatest": "2025-07-16",
+   "source": "gamebanana.com",
+   "versions": [
+    {
+     "version": "2025-07-16",
+     "url": "https://gamebanana.com/dl/1478566"
+    }
+   ]
+  },
+  {
+   "id": 200607380,
+   "popularity": 11,
+   "updated": 1752694787,
+   "name": "blue baby vascaino",
+   "author": "sudavan",
+   "description": "baseado no fato irrefutavel dito por navarro! esse mod contem: -o blue baby com a roupa do vasco -o the poop é a logo do vasco -fate e fate s'reward -tela de transição do blue baby ainda planejo mudar alguns dos itens envolvidos com o blue baby em futuras atualizações",
+   "icon": "https://images.gamebanana.com/img/ss/mods/220-90_6877ffd0bf081.jpg",
+   "categories": [
+    "items",
+    "skins"
+   ],
+   "lua": false,
+   "game": "repentance",
+   "tags": [],
+   "officialLatest": "2025-07-16",
+   "source": "gamebanana.com",
+   "versions": [
+    {
+     "version": "2025-07-16",
+     "url": "https://gamebanana.com/dl/1478563"
+    }
+   ]
+  },
+  {
+   "id": 200593686,
+   "popularity": 21,
+   "updated": 1746908637,
+   "name": "BOYFRIEND IN ISAAC!!",
+   "author": "boyfriendfan",
+   "description": "2024-4-22 - Flight Issue Fixed 2024-4-19 - Stats Issue Fixed Simple Character Template for The Binding of Isaac Repentance Some Information files in the mod files Edit Starting Items in \"\\content\\players.xml\" Edit Stats in \"\\main.lua\" Edit Player Sprites in \"\\resources\\gfx\\characters\\costumes\" Edit other important graphics in \"\\resources\\gfx\\ui\" Please tell me if i'm missing something so that I can expand this. I'm working on adding the custom ghost, custom flight variations, and tainted characters. Also I have not tested the co-op features.",
+   "icon": "https://images.gamebanana.com/img/ss/mods/220-90_681fb5abd30d5.jpg",
+   "categories": [
+    "characters",
+    "items",
+    "skins",
+    "ui"
+   ],
+   "lua": true,
+   "game": "repentance",
+   "tags": [],
+   "officialLatest": "2025-05-10",
+   "source": "gamebanana.com",
+   "versions": [
+    {
+     "version": "2025-05-10",
+     "url": "https://gamebanana.com/dl/1436971"
+    }
+   ]
+  },
+  {
+   "id": 200582902,
+   "popularity": 25,
+   "updated": 1746660009,
+   "name": "THE BINDING OF ISAAC REPENTENCE+:PLAYABLE ANDY V2",
+   "author": "boyfriendfan",
+   "description": "This mod is a character template to use for character mods! AND YES, IT IS COMPATIBLE WITH REPENTANCE!!! I'm really new to coding and TBoI modding, so don't bully me if the code is bad :c Anyway! If you want to download it off of a Google Drive instead of downloading it on steam and digging through your mods folder to find it, download it here instead!!! https://drive.google.com/drive/folders/1zPVsnDgkr9LLT5yI-8y1uIzSfjMtEvv3?usp=sharing Thats about it! Enjoy!!!",
+   "icon": "https://images.gamebanana.com/img/ss/mods/220-90_681be97a8a477.jpg",
+   "categories": [
+    "characters",
+    "skins"
+   ],
+   "lua": true,
+   "game": "repentance",
+   "tags": [],
+   "officialLatest": "2.0",
+   "source": "gamebanana.com",
+   "versions": [
+    {
+     "version": "2.0",
+     "url": "https://gamebanana.com/dl/1404770"
+    }
+   ]
+  },
+  {
+   "id": 200492718,
+   "popularity": 32,
+   "updated": 1706479408,
+   "name": "FIRE IN THE HOLE!! ????????????????????",
+   "author": "MOverERR",
+   "description": null,
+   "icon": "https://images.gamebanana.com/img/ss/mods/220-90_65b6cec9f3686.jpg",
+   "categories": [
+    "items",
+    "skins",
+    "sounds"
+   ],
+   "lua": true,
+   "game": "repentance",
+   "tags": [],
+   "officialLatest": "2024-01-28",
+   "source": "gamebanana.com",
+   "versions": [
+    {
+     "version": "2024-01-28",
+     "url": "https://gamebanana.com/dl/1129783"
+    }
+   ]
+  },
+  {
+   "id": 200453531,
+   "popularity": 36,
+   "updated": 1688249387,
+   "name": "GUY WITH MOUTH FULL OF COINS AS HEAD OF THE KEEPER",
+   "author": "Dermy",
+   "description": "This silly image i saw on twitter as the head of the keeper 🤑🤑🤑",
+   "icon": "https://images.gamebanana.com/img/ss/mods/220-90_64a0a40129584.jpg",
+   "categories": [
+    "skins"
+   ],
+   "lua": false,
+   "game": "repentance",
+   "tags": [],
+   "officialLatest": "2023-07-01",
+   "source": "gamebanana.com",
+   "versions": [
+    {
+     "version": "2023-07-01",
+     "url": "https://gamebanana.com/dl/1011836"
+    }
+   ]
+  },
+  {
+   "id": 200248288,
+   "popularity": 44,
+   "updated": 1547958186,
+   "name": "The Cosmic Trite",
+   "author": "That Azazel Fire",
+   "description": null,
+   "icon": "https://images.gamebanana.com/img/ss/mods/220-90_5c43f740acf34.jpg",
+   "categories": [
+    "bosses",
+    "skins"
+   ],
+   "lua": true,
+   "game": "afterbirth",
+   "tags": [],
+   "officialLatest": "2019-01-20",
+   "source": "gamebanana.com",
+   "versions": [
+    {
+     "version": "2019-01-20",
+     "url": "https://gamebanana.com/dl/407659"
+    }
+   ]
+  },
+  {
+   "id": 200248289,
+   "popularity": 65,
+   "updated": 1547957526,
+   "name": "The Cosmic Gaper",
+   "author": "That Azazel Fire",
+   "description": "The Cosmic Gaper is a brand new enemy that behaves similarly to PVZ Heroes' Cosmic Characters which Conjure a Character of it's type. Cosmic Gaper will summon a random Gaper Class foe so watch out!",
+   "icon": "https://images.gamebanana.com/img/ss/mods/220-90_5c43f3bcbc5cf.jpg",
+   "categories": [
+    "bosses",
+    "characters",
+    "skins"
+   ],
+   "lua": true,
+   "game": "afterbirth",
+   "tags": [],
+   "officialLatest": "2019-01-20",
+   "source": "gamebanana.com",
+   "versions": [
+    {
+     "version": "2019-01-20",
+     "url": "https://gamebanana.com/dl/407657"
     }
    ]
   }
