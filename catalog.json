@@ -1,6 +1,6 @@
 {
  "schema": 4,
- "updated": "2026-11-30T10:51:00.896518Z",
+ "updated": "2026-11-30T13:32:00.719291Z",
  "mods": [
   {
    "id": 243083536,
@@ -3231,7 +3231,7 @@
   {
    "id": 1411057196,
    "popularity": 0,
-   "updated": 1793026333,
+   "updated": 1796042550,
    "name": "Isaac-Modpack-ES",
    "author": "iShun05",
    "description": "Mide cuánto tarda cada mod en sus callbacks (ms por fotograma) para encontrar qué mod causa lag. Se carga el primero y solo mide si el escáner está activado (config.lua, lo escribe el instalador o isaac_pack.py escaner on). Los resultados se ven en el panel «Packs ES» → Escáner y se anotan en log.txt y en data/!!!isaac_pack_scanner/save1.dat, junto con los errores Lua de cada mod. Parte de Isaac-Modpack-ES. Contacto: https://www.instagram.com/_shun._05/",
@@ -3747,36 +3747,6 @@
    ]
   },
   {
-   "id": 121718935,
-   "popularity": 0,
-   "updated": 1521345430,
-   "name": "TBOI_customMusic",
-   "author": "meltingscales",
-   "description": "Mod that lets you set your own music! TL;DR: You make a list of songs, turn off the game's music, and listen to your music through a web interface. Songs change when room types change. ## How does it work? TBOI AB+ does NOT (through its LUA API): - allow you to add NEW music. - allow you to add NEW sounds. Most music mods you see just overwrite music. Nothing wrong with this, but what if you want your own songs? **I don't actually add new music to the game files, or touch them at all.** ## Well then how tf does it work? Rather, this mod: - Starts a Python Django webserver on port `8000` that listens - Communicates to a webserver whenever you change room types. - Webserver writes down the room in a `sqlite3` database. - This webserver talks to your browser, that will ask for appropriate music. - You define what tracks play in an `.xml` file. ## Do I need to do anything before I install it",
-   "icon": null,
-   "categories": [
-    "sounds",
-    "tools",
-    "ui"
-   ],
-   "lua": true,
-   "game": "afterbirth",
-   "tags": [
-    "django",
-    "tboi",
-    "the-binding-of-isaac",
-    "webserver"
-   ],
-   "officialLatest": "1.0",
-   "source": "github.com/meltingscales/TBOI_customMusic",
-   "versions": [
-    {
-     "version": "1.0",
-     "url": "https://github.com/meltingscales/TBOI_customMusic/archive/refs/tags/1.0.zip"
-    }
-   ]
-  },
-  {
    "id": 442245202,
    "popularity": 0,
    "updated": 1640802112,
@@ -3803,6 +3773,36 @@
     {
      "version": "2021-12-29",
      "url": "https://github.com/MarcSerret51/RainbowDice/archive/refs/heads/master.zip"
+    }
+   ]
+  },
+  {
+   "id": 121718935,
+   "popularity": 0,
+   "updated": 1521345430,
+   "name": "TBOI_customMusic",
+   "author": "meltingscales",
+   "description": "Mod that lets you set your own music! TL;DR: You make a list of songs, turn off the game's music, and listen to your music through a web interface. Songs change when room types change. ## How does it work? TBOI AB+ does NOT (through its LUA API): - allow you to add NEW music. - allow you to add NEW sounds. Most music mods you see just overwrite music. Nothing wrong with this, but what if you want your own songs? **I don't actually add new music to the game files, or touch them at all.** ## Well then how tf does it work? Rather, this mod: - Starts a Python Django webserver on port `8000` that listens - Communicates to a webserver whenever you change room types. - Webserver writes down the room in a `sqlite3` database. - This webserver talks to your browser, that will ask for appropriate music. - You define what tracks play in an `.xml` file. ## Do I need to do anything before I install it",
+   "icon": null,
+   "categories": [
+    "sounds",
+    "tools",
+    "ui"
+   ],
+   "lua": true,
+   "game": "afterbirth",
+   "tags": [
+    "django",
+    "tboi",
+    "the-binding-of-isaac",
+    "webserver"
+   ],
+   "officialLatest": "1.0",
+   "source": "github.com/meltingscales/TBOI_customMusic",
+   "versions": [
+    {
+     "version": "1.0",
+     "url": "https://github.com/meltingscales/TBOI_customMusic/archive/refs/tags/1.0.zip"
     }
    ]
   },
@@ -4095,6 +4095,30 @@
    ]
   },
   {
+   "id": 1022515076,
+   "popularity": 0,
+   "updated": 1767103683,
+   "name": "RedBulb-Inversion",
+   "author": "Blablabla3012",
+   "description": null,
+   "icon": null,
+   "categories": [
+    "items",
+    "skins"
+   ],
+   "lua": true,
+   "game": "repentance",
+   "tags": [],
+   "officialLatest": null,
+   "source": "github.com/Blablabla3012/RedBulb-Inversion",
+   "versions": [
+    {
+     "version": "2025-12-30",
+     "url": "https://github.com/Blablabla3012/RedBulb-Inversion/archive/refs/heads/main.zip"
+    }
+   ]
+  },
+  {
    "id": 1309383956,
    "popularity": 0,
    "updated": 1789086072,
@@ -4116,30 +4140,6 @@
     {
      "version": "2026-09-11",
      "url": "https://github.com/Ewrcraft/torment/archive/refs/heads/main.zip"
-    }
-   ]
-  },
-  {
-   "id": 1022515076,
-   "popularity": 0,
-   "updated": 1767103683,
-   "name": "RedBulb-Inversion",
-   "author": "Blablabla3012",
-   "description": null,
-   "icon": null,
-   "categories": [
-    "items",
-    "skins"
-   ],
-   "lua": true,
-   "game": "repentance",
-   "tags": [],
-   "officialLatest": null,
-   "source": "github.com/Blablabla3012/RedBulb-Inversion",
-   "versions": [
-    {
-     "version": "2025-12-30",
-     "url": "https://github.com/Blablabla3012/RedBulb-Inversion/archive/refs/heads/main.zip"
     }
    ]
   },
@@ -4219,27 +4219,6 @@
    ]
   },
   {
-   "id": 877430160,
-   "popularity": 0,
-   "updated": 1748322829,
-   "name": "The-Lost-old-unlock-method",
-   "author": "AutisticGoat",
-   "description": "mod de isaac",
-   "icon": null,
-   "categories": [],
-   "lua": true,
-   "game": "repentance",
-   "tags": [],
-   "officialLatest": null,
-   "source": "github.com/AutisticGoat/The-Lost-old-unlock-method",
-   "versions": [
-    {
-     "version": "2025-05-27",
-     "url": "https://github.com/AutisticGoat/The-Lost-old-unlock-method/archive/refs/heads/main.zip"
-    }
-   ]
-  },
-  {
    "id": 791741850,
    "popularity": 0,
    "updated": 1719594568,
@@ -4262,6 +4241,27 @@
     {
      "version": "2024-06-28",
      "url": "https://github.com/MagicalMatrix/thebindingofgsa/archive/refs/heads/main.zip"
+    }
+   ]
+  },
+  {
+   "id": 877430160,
+   "popularity": 0,
+   "updated": 1748322829,
+   "name": "The-Lost-old-unlock-method",
+   "author": "AutisticGoat",
+   "description": "mod de isaac",
+   "icon": null,
+   "categories": [],
+   "lua": true,
+   "game": "repentance",
+   "tags": [],
+   "officialLatest": null,
+   "source": "github.com/AutisticGoat/The-Lost-old-unlock-method",
+   "versions": [
+    {
+     "version": "2025-05-27",
+     "url": "https://github.com/AutisticGoat/The-Lost-old-unlock-method/archive/refs/heads/main.zip"
     }
    ]
   },
@@ -5610,6 +5610,31 @@
    ]
   },
   {
+   "id": 949188514,
+   "popularity": 0,
+   "updated": 1742075551,
+   "name": "Isaac-Larl-Mod",
+   "author": "CarlSagan42Makerspace",
+   "description": "Troll mod for CarlSagan42",
+   "icon": null,
+   "categories": [
+    "items",
+    "skins",
+    "sounds"
+   ],
+   "lua": true,
+   "game": "repentance",
+   "tags": [],
+   "officialLatest": null,
+   "source": "github.com/CarlSagan42Makerspace/Isaac-Larl-Mod",
+   "versions": [
+    {
+     "version": "2025-03-15",
+     "url": "https://github.com/CarlSagan42Makerspace/Isaac-Larl-Mod/archive/refs/heads/main.zip"
+    }
+   ]
+  },
+  {
    "id": 113284458,
    "popularity": 0,
    "updated": 1512545889,
@@ -5677,31 +5702,6 @@
     {
      "version": "2017-03-04",
      "url": "https://github.com/Tempus/isaac-racing-mod/archive/refs/heads/master.zip"
-    }
-   ]
-  },
-  {
-   "id": 949188514,
-   "popularity": 0,
-   "updated": 1742075551,
-   "name": "Isaac-Larl-Mod",
-   "author": "CarlSagan42Makerspace",
-   "description": "Troll mod for CarlSagan42",
-   "icon": null,
-   "categories": [
-    "items",
-    "skins",
-    "sounds"
-   ],
-   "lua": true,
-   "game": "repentance",
-   "tags": [],
-   "officialLatest": null,
-   "source": "github.com/CarlSagan42Makerspace/Isaac-Larl-Mod",
-   "versions": [
-    {
-     "version": "2025-03-15",
-     "url": "https://github.com/CarlSagan42Makerspace/Isaac-Larl-Mod/archive/refs/heads/main.zip"
     }
    ]
   },
@@ -5986,31 +5986,6 @@
    ]
   },
   {
-   "id": 724516032,
-   "popularity": 0,
-   "updated": 1702169640,
-   "name": "Plum-Character-Mod",
-   "author": "esha-v",
-   "description": "New Character: Another Plum New Active Item: Plum Recorder Character Mod created for https://www.youtube.com/@AnotherMattPlayingIsaac Created by Augusata https://www.youtube.com/channel/UCelJsL147dvq2A9xa4M7UGg Have you ever wanted to feel like baby plum the way Spider-man for the PS5 makes you FEEL like Spider-man? Well now you can! Another Plum has innate knockback when firing, which scales with your speed! So be careful if you're at the speed cap.. Alongside that, Another Plum starts out with Neptunus to make you really FEEL like you're Baby Plum. Another Plum starts with a custom pocket active item: Plum Recorder! Plum Recorder has a 4 room charge and has the chance to do one of the following when used: (%) chance to activate the \"Plum Flute\" affect, causing Baby Plum to assist Isaac for the current room (%) chance to spawn 3 Fruity Plum familiars to assist Isaac for the current room",
-   "icon": null,
-   "categories": [
-    "characters",
-    "items",
-    "skins"
-   ],
-   "lua": true,
-   "game": "repentance",
-   "tags": [],
-   "officialLatest": null,
-   "source": "github.com/esha-v/Plum-Character-Mod",
-   "versions": [
-    {
-     "version": "2023-12-10",
-     "url": "https://github.com/esha-v/Plum-Character-Mod/archive/refs/heads/master.zip"
-    }
-   ]
-  },
-  {
    "id": 928373394,
    "popularity": 0,
    "updated": 1738852234,
@@ -6036,9 +6011,34 @@
    ]
   },
   {
+   "id": 724516032,
+   "popularity": 0,
+   "updated": 1702169640,
+   "name": "Plum-Character-Mod",
+   "author": "esha-v",
+   "description": "New Character: Another Plum New Active Item: Plum Recorder Character Mod created for https://www.youtube.com/@AnotherMattPlayingIsaac Created by Augusata https://www.youtube.com/channel/UCelJsL147dvq2A9xa4M7UGg Have you ever wanted to feel like baby plum the way Spider-man for the PS5 makes you FEEL like Spider-man? Well now you can! Another Plum has innate knockback when firing, which scales with your speed! So be careful if you're at the speed cap.. Alongside that, Another Plum starts out with Neptunus to make you really FEEL like you're Baby Plum. Another Plum starts with a custom pocket active item: Plum Recorder! Plum Recorder has a 4 room charge and has the chance to do one of the following when used: (%) chance to activate the \"Plum Flute\" affect, causing Baby Plum to assist Isaac for the current room (%) chance to spawn 3 Fruity Plum familiars to assist Isaac for the current room",
+   "icon": null,
+   "categories": [
+    "characters",
+    "items",
+    "skins"
+   ],
+   "lua": true,
+   "game": "repentance",
+   "tags": [],
+   "officialLatest": null,
+   "source": "github.com/esha-v/Plum-Character-Mod",
+   "versions": [
+    {
+     "version": "2023-12-10",
+     "url": "https://github.com/esha-v/Plum-Character-Mod/archive/refs/heads/master.zip"
+    }
+   ]
+  },
+  {
    "id": 886251632,
    "popularity": 0,
-   "updated": 1796032996,
+   "updated": 1796035325,
    "name": "TBOI-Devil-Daggers-mod",
    "author": "SgtBlackDeer",
    "description": "I tried to recreate the game DEVIL DAGGERS in TBOI . You will find in this mod : A new challenge \"Devil Daggers\" that imitates the game. A new nameless(?) playable character and his tainted version. 2 items New enemies. Collecting gems will give you more firepower if you have one of the Devil Daggers items. For a good balance, gems needed for upgrades are divided by 2 when playing with the new character. This mod is not perfect but I tried my best to tribute this game I love (even if I suck at it). For the game stability, in the challenge at 259 seconds, only 1 Gigapede will appear as 150 Larry parts at the same time break the game. Items are compatible with the External Item Description mod. I would like to thank the Modding Of Isaac community that helped me fix some problems and the Devil Daggers wiki for the infos. Feel free to give me feedback or try to improve my mod. Enjoy. Every s",
@@ -6059,31 +6059,6 @@
     {
      "version": "2026-11-30",
      "url": "https://github.com/SgtBlackDeer/TBOI-Devil-Daggers-mod/archive/refs/heads/main.zip"
-    }
-   ]
-  },
-  {
-   "id": 1026980062,
-   "popularity": 0,
-   "updated": 1756967776,
-   "name": "RepentancePlus-AP-Mod",
-   "author": "iWasntHere",
-   "description": "Archipelago mod for The Binding of Isaac: Repentance+",
-   "icon": null,
-   "categories": [
-    "bosses",
-    "items",
-    "skins"
-   ],
-   "lua": true,
-   "game": "repentance",
-   "tags": [],
-   "officialLatest": null,
-   "source": "github.com/iWasntHere/RepentancePlus-AP-Mod",
-   "versions": [
-    {
-     "version": "2025-09-04",
-     "url": "https://github.com/iWasntHere/RepentancePlus-AP-Mod/archive/refs/heads/main.zip"
     }
    ]
   },
@@ -6134,6 +6109,31 @@
     {
      "version": "2025-11-20",
      "url": "https://github.com/snohoho/tboi-reimu-mod/archive/refs/heads/main.zip"
+    }
+   ]
+  },
+  {
+   "id": 1026980062,
+   "popularity": 0,
+   "updated": 1756967776,
+   "name": "RepentancePlus-AP-Mod",
+   "author": "iWasntHere",
+   "description": "Archipelago mod for The Binding of Isaac: Repentance+",
+   "icon": null,
+   "categories": [
+    "bosses",
+    "items",
+    "skins"
+   ],
+   "lua": true,
+   "game": "repentance",
+   "tags": [],
+   "officialLatest": null,
+   "source": "github.com/iWasntHere/RepentancePlus-AP-Mod",
+   "versions": [
+    {
+     "version": "2025-09-04",
+     "url": "https://github.com/iWasntHere/RepentancePlus-AP-Mod/archive/refs/heads/main.zip"
     }
    ]
   },
@@ -6525,6 +6525,55 @@
    ]
   },
   {
+   "id": 955346502,
+   "popularity": 0,
+   "updated": 1760080522,
+   "name": "Mod_on_hit_isaac",
+   "author": "Jaxousama",
+   "description": null,
+   "icon": null,
+   "categories": [
+    "items",
+    "skins"
+   ],
+   "lua": true,
+   "game": "repentance",
+   "tags": [],
+   "officialLatest": null,
+   "source": "github.com/Jaxousama/Mod_on_hit_isaac",
+   "versions": [
+    {
+     "version": "2025-10-10",
+     "url": "https://github.com/Jaxousama/Mod_on_hit_isaac/archive/refs/heads/main.zip"
+    }
+   ]
+  },
+  {
+   "id": 1392849000,
+   "popularity": 0,
+   "updated": 1792963137,
+   "name": "green-lantern-isaac-mod",
+   "author": "danicaju",
+   "description": "In brightest day, in blackest night... Hal Jordan, the Green Lantern of Sector 2814, enters the Binding of Isaac! Includes Hal Jordan, Tainted Hal (Parallax), 6 new items, and 1 new trinket.",
+   "icon": null,
+   "categories": [
+    "characters",
+    "items",
+    "skins"
+   ],
+   "lua": true,
+   "game": "repentance",
+   "tags": [],
+   "officialLatest": null,
+   "source": "github.com/danicaju/green-lantern-isaac-mod",
+   "versions": [
+    {
+     "version": "2026-10-25",
+     "url": "https://github.com/danicaju/green-lantern-isaac-mod/archive/refs/heads/main.zip"
+    }
+   ]
+  },
+  {
    "id": 271289079,
    "popularity": 0,
    "updated": 1608422130,
@@ -6596,55 +6645,6 @@
     {
      "version": "2026-09-16",
      "url": "https://github.com/EllieDoesStuff/classy-bosses/archive/refs/heads/main.zip"
-    }
-   ]
-  },
-  {
-   "id": 955346502,
-   "popularity": 0,
-   "updated": 1760080522,
-   "name": "Mod_on_hit_isaac",
-   "author": "Jaxousama",
-   "description": null,
-   "icon": null,
-   "categories": [
-    "items",
-    "skins"
-   ],
-   "lua": true,
-   "game": "repentance",
-   "tags": [],
-   "officialLatest": null,
-   "source": "github.com/Jaxousama/Mod_on_hit_isaac",
-   "versions": [
-    {
-     "version": "2025-10-10",
-     "url": "https://github.com/Jaxousama/Mod_on_hit_isaac/archive/refs/heads/main.zip"
-    }
-   ]
-  },
-  {
-   "id": 1392849000,
-   "popularity": 0,
-   "updated": 1792963137,
-   "name": "green-lantern-isaac-mod",
-   "author": "danicaju",
-   "description": "In brightest day, in blackest night... Hal Jordan, the Green Lantern of Sector 2814, enters the Binding of Isaac! Includes Hal Jordan, Tainted Hal (Parallax), 6 new items, and 1 new trinket.",
-   "icon": null,
-   "categories": [
-    "characters",
-    "items",
-    "skins"
-   ],
-   "lua": true,
-   "game": "repentance",
-   "tags": [],
-   "officialLatest": null,
-   "source": "github.com/danicaju/green-lantern-isaac-mod",
-   "versions": [
-    {
-     "version": "2026-10-25",
-     "url": "https://github.com/danicaju/green-lantern-isaac-mod/archive/refs/heads/main.zip"
     }
    ]
   },
@@ -7092,30 +7092,6 @@
    ]
   },
   {
-   "id": 370405019,
-   "popularity": 0,
-   "updated": 1663096769,
-   "name": "isaac-overcome-curses",
-   "author": "TheGor1lla",
-   "description": "[h1] Overcome Curses [/h1] Simple mod that deactives curses (minus Labyrinth, because you know...) once the floor boss is killed. [h2] Now configurable! [/h2] Overcome Curses now supports !! Mod Config Menu Pure If you are a fan of using the debug menu, you can also configure the mod that way, simply check it out by typing: overcome help [h2] If you have Feedback or feature requests, feel free to contact me! [/h2]",
-   "icon": "https://raw.githubusercontent.com/TheGor1lla/isaac-overcome-curses/main/OvercomeCurses.png",
-   "categories": [
-    "bosses",
-    "tools"
-   ],
-   "lua": true,
-   "game": "repentance",
-   "tags": [],
-   "officialLatest": null,
-   "source": "github.com/TheGor1lla/isaac-overcome-curses",
-   "versions": [
-    {
-     "version": "2022-09-13",
-     "url": "https://github.com/TheGor1lla/isaac-overcome-curses/archive/refs/heads/main.zip"
-    }
-   ]
-  },
-  {
    "id": 742601965,
    "popularity": 0,
    "updated": 1708103801,
@@ -7136,6 +7112,30 @@
     {
      "version": "2024-02-16",
      "url": "https://github.com/ybbat/noMoreDailies/archive/refs/heads/main.zip"
+    }
+   ]
+  },
+  {
+   "id": 370405019,
+   "popularity": 0,
+   "updated": 1663096769,
+   "name": "isaac-overcome-curses",
+   "author": "TheGor1lla",
+   "description": "[h1] Overcome Curses [/h1] Simple mod that deactives curses (minus Labyrinth, because you know...) once the floor boss is killed. [h2] Now configurable! [/h2] Overcome Curses now supports !! Mod Config Menu Pure If you are a fan of using the debug menu, you can also configure the mod that way, simply check it out by typing: overcome help [h2] If you have Feedback or feature requests, feel free to contact me! [/h2]",
+   "icon": "https://raw.githubusercontent.com/TheGor1lla/isaac-overcome-curses/main/OvercomeCurses.png",
+   "categories": [
+    "bosses",
+    "tools"
+   ],
+   "lua": true,
+   "game": "repentance",
+   "tags": [],
+   "officialLatest": null,
+   "source": "github.com/TheGor1lla/isaac-overcome-curses",
+   "versions": [
+    {
+     "version": "2022-09-13",
+     "url": "https://github.com/TheGor1lla/isaac-overcome-curses/archive/refs/heads/main.zip"
     }
    ]
   },
@@ -8474,29 +8474,6 @@
    ]
   },
   {
-   "id": 301085150,
-   "popularity": 0,
-   "updated": 1601803471,
-   "name": "lost_no_d4",
-   "author": "bradleymoore111",
-   "description": "A mod that removes the D4 as a starting item from The Lost.",
-   "icon": null,
-   "categories": [
-    "items"
-   ],
-   "lua": true,
-   "game": "repentance",
-   "tags": [],
-   "officialLatest": null,
-   "source": "github.com/bradleymoore111/lost_no_d4",
-   "versions": [
-    {
-     "version": "2020-10-04",
-     "url": "https://github.com/bradleymoore111/lost_no_d4/archive/refs/heads/main.zip"
-    }
-   ]
-  },
-  {
    "id": 1316675451,
    "popularity": 0,
    "updated": 1786392927,
@@ -8518,6 +8495,29 @@
     {
      "version": "2026-08-10",
      "url": "https://github.com/BevBeverage1/Waterworks/archive/refs/heads/main.zip"
+    }
+   ]
+  },
+  {
+   "id": 301085150,
+   "popularity": 0,
+   "updated": 1601803471,
+   "name": "lost_no_d4",
+   "author": "bradleymoore111",
+   "description": "A mod that removes the D4 as a starting item from The Lost.",
+   "icon": null,
+   "categories": [
+    "items"
+   ],
+   "lua": true,
+   "game": "repentance",
+   "tags": [],
+   "officialLatest": null,
+   "source": "github.com/bradleymoore111/lost_no_d4",
+   "versions": [
+    {
+     "version": "2020-10-04",
+     "url": "https://github.com/bradleymoore111/lost_no_d4/archive/refs/heads/main.zip"
     }
    ]
   },
@@ -10515,7 +10515,7 @@
   },
   {
    "id": 200582902,
-   "popularity": 25,
+   "popularity": 26,
    "updated": 1746660009,
    "name": "THE BINDING OF ISAAC REPENTENCE+:PLAYABLE ANDY V2",
    "author": "boyfriendfan",
