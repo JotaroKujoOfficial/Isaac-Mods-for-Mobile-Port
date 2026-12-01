@@ -1,11 +1,11 @@
 {
  "schema": 5,
- "updated": "2026-12-01T03:12:14.669166Z",
+ "updated": "2026-12-01T20:51:59.542598Z",
  "mods": [
   {
    "id": 243083536,
    "popularity": 365,
-   "updated": 1793484804,
+   "updated": 1796139065,
    "name": "External-Item-Descriptions",
    "author": "wofsauge",
    "description": "This mod displays detailed information about all items, trinkets, cards, runes and pills DIRECTLY onto your screen. Say goodbye to your browser tab with platinumgod or the wiki open ;) The Steam-Workshop version of this mod is compatible with Afterbirth+, Repentance, Repentogon and Repentance+. There are also versions for Rebirth or Afterbirth , as well as Epic Games, GoG and other sources . Need help or want to chat? Join our Discord server! Check this project out on GitHub! Compatible with Afterbirth+, Repentance and Repentogon Displays information for all collectibles, trinkets, cards, runes, pills, horsepills and some rooms Displays additional information like item type, charges, transformations, Spindown Dice results, Bag of Crafting recipes, TMTRAINER item effects (Detailed informations require REPENTOGON installed!), and much much more! Mod support for nearly all mods! Extended fe",
@@ -16,9 +16,13 @@
    "lua": true,
    "game": "repentance",
    "tags": [],
-   "officialLatest": "5.26",
+   "officialLatest": "5.27",
    "source": "github.com/wofsauge/External-Item-Descriptions",
    "versions": [
+    {
+     "version": "5.27",
+     "url": "https://github.com/wofsauge/External-Item-Descriptions/releases/download/V5.27/external.item.descriptions.zip"
+    },
     {
      "version": "5.26",
      "url": "https://github.com/wofsauge/External-Item-Descriptions/releases/download/V5.26/external.item.descriptions.zip"
@@ -26,10 +30,6 @@
     {
      "version": "5.25",
      "url": "https://github.com/wofsauge/External-Item-Descriptions/releases/download/V5.25/external.item.descriptions.zip"
-    },
-    {
-     "version": "5.24",
-     "url": "https://github.com/wofsauge/External-Item-Descriptions/releases/download/V5.24/external.item.descriptions.zip"
     }
    ],
    "sig": {
@@ -704,6 +704,361 @@
    }
   },
   {
+   "id": 1027508276,
+   "popularity": 4,
+   "updated": 1754708619,
+   "name": "IsaacCoyote",
+   "author": "QDis233",
+   "description": "挨电",
+   "icon": null,
+   "categories": [],
+   "lua": true,
+   "game": "repentance",
+   "tags": [
+    "dg-lab",
+    "dglab",
+    "isaac-mod"
+   ],
+   "officialLatest": "1.0.1",
+   "source": "github.com/QDis233/IsaacCoyote",
+   "versions": [
+    {
+     "version": "1.0.1",
+     "url": "https://github.com/QDis233/IsaacCoyote/releases/download/v1.0.1/IsaacCoyote-v1.0.1.zip"
+    },
+    {
+     "version": "1.0.0",
+     "url": "https://github.com/QDis233/IsaacCoyote/releases/download/v1.0.0/IsaacCoyote-v1.0.0.zip"
+    }
+   ],
+   "sig": {
+    "lua": 1,
+    "png": 0,
+    "snd": 0,
+    "items": false,
+    "players": false,
+    "ents": false,
+    "lang": false,
+    "font": false,
+    "total": 8
+   }
+  },
+  {
+   "id": 258359600,
+   "popularity": 4,
+   "updated": 1624990152,
+   "name": "IsaacOnTwitchFixBlackScreen",
+   "author": "VirtualZer0",
+   "description": "[OBSOLETE] This mod should fix black screen in Isaac On Twitch Reloaded mod",
+   "icon": null,
+   "categories": [],
+   "lua": true,
+   "game": "repentance",
+   "tags": [
+    "gamedev",
+    "lua",
+    "mod",
+    "tboi"
+   ],
+   "officialLatest": null,
+   "source": "github.com/VirtualZer0/IsaacOnTwitchFixBlackScreen",
+   "versions": [
+    {
+     "version": "2021-06-29",
+     "url": "https://github.com/VirtualZer0/IsaacOnTwitchFixBlackScreen/archive/refs/heads/master.zip"
+    }
+   ],
+   "sig": {
+    "lua": 1,
+    "png": 0,
+    "snd": 0,
+    "items": false,
+    "players": false,
+    "ents": false,
+    "lang": false,
+    "font": false,
+    "total": 4
+   }
+  },
+  {
+   "id": 452360669,
+   "popularity": 4,
+   "updated": 1643215322,
+   "name": "tboi-project",
+   "author": "HalfFace666",
+   "description": "mod mod mod for binding of isaac mod binding isaac mod yes with big boobs and many dongers",
+   "icon": null,
+   "categories": [
+    "bosses"
+   ],
+   "lua": true,
+   "game": "repentance",
+   "tags": [],
+   "officialLatest": null,
+   "source": "github.com/HalfFace666/tboi-project",
+   "versions": [
+    {
+     "version": "2022-01-26",
+     "url": "https://github.com/HalfFace666/tboi-project/archive/refs/heads/main.zip"
+    }
+   ],
+   "sig": {
+    "lua": 8,
+    "png": 53,
+    "snd": 0,
+    "items": false,
+    "players": false,
+    "ents": true,
+    "lang": false,
+    "font": false,
+    "total": 191
+   }
+  },
+  {
+   "id": 675102423,
+   "popularity": 4,
+   "updated": 1691512477,
+   "name": "Printer",
+   "author": "CalartsMonke",
+   "description": "Printer Mod for The Binding of Isaac Repentance",
+   "icon": null,
+   "categories": [
+    "bosses",
+    "items"
+   ],
+   "lua": true,
+   "game": "repentance",
+   "tags": [],
+   "officialLatest": null,
+   "source": "github.com/CalartsMonke/Printer",
+   "versions": [
+    {
+     "version": "2023-08-08",
+     "url": "https://github.com/CalartsMonke/Printer/archive/refs/heads/main.zip"
+    }
+   ],
+   "sig": {
+    "lua": 1,
+    "png": 5,
+    "snd": 0,
+    "items": true,
+    "players": false,
+    "ents": true,
+    "lang": false,
+    "font": false,
+    "total": 24
+   }
+  },
+  {
+   "id": 456469449,
+   "popularity": 4,
+   "updated": 1795150371,
+   "name": "isaac-mod-config-menu-chinese",
+   "author": "frto027",
+   "description": "这是Mod Config Menu的中文版本（中文字体+翻译api支持） This is the Chinese version of Mod Config Menu. If you don't speak Chinese, don't use it. No new features will be added to this mod, but if someone else maintains the original version of MCM, I may follow in to ensure compatibility. Chinese font support is added. The translation API is added to the original logic. Original mod link (thanks to the original author piber): I'm not the original author. Sorry but I don't have enough time to maintain the functions. Please don't ask anything other than the Chinese version here.",
+   "icon": null,
+   "categories": [
+    "fonts",
+    "lang"
+   ],
+   "lua": true,
+   "game": "repentance",
+   "tags": [],
+   "officialLatest": null,
+   "source": "github.com/frto027/isaac-mod-config-menu-chinese",
+   "versions": [
+    {
+     "version": "2026-11-20",
+     "url": "https://github.com/frto027/isaac-mod-config-menu-chinese/archive/refs/heads/main.zip"
+    }
+   ],
+   "sig": {
+    "lua": 8,
+    "png": 28,
+    "snd": 0,
+    "items": false,
+    "players": false,
+    "ents": false,
+    "lang": false,
+    "font": true,
+    "total": 93
+   }
+  },
+  {
+   "id": 582333227,
+   "popularity": 4,
+   "updated": 1697232455,
+   "name": "BOI-Off-Screen-Indicators",
+   "author": "PixelPlz",
+   "description": "Public repository for the mod \"Off-Screen Indicators\" for the Binding of Isaac: Repentance",
+   "icon": null,
+   "categories": [],
+   "lua": true,
+   "game": "repentance",
+   "tags": [],
+   "officialLatest": null,
+   "source": "github.com/PixelPlz/BOI-Off-Screen-Indicators",
+   "versions": [
+    {
+     "version": "2023-10-13",
+     "url": "https://github.com/PixelPlz/BOI-Off-Screen-Indicators/archive/refs/heads/main.zip"
+    }
+   ],
+   "sig": {
+    "lua": 5,
+    "png": 19,
+    "snd": 0,
+    "items": false,
+    "players": false,
+    "ents": false,
+    "lang": false,
+    "font": false,
+    "total": 46
+   }
+  },
+  {
+   "id": 1087833351,
+   "popularity": 4,
+   "updated": 1773013232,
+   "name": "RepentogonBackport",
+   "author": "catinsurance",
+   "description": "A backport of Isaac Repentance+ features to the version Repentogon support.",
+   "icon": null,
+   "categories": [],
+   "lua": true,
+   "game": "repentance",
+   "tags": [],
+   "officialLatest": null,
+   "source": "github.com/catinsurance/RepentogonBackport",
+   "versions": [
+    {
+     "version": "2026-03-08",
+     "url": "https://github.com/catinsurance/RepentogonBackport/archive/refs/heads/main.zip"
+    }
+   ],
+   "sig": {
+    "lua": 27,
+    "png": 0,
+    "snd": 0,
+    "items": false,
+    "players": false,
+    "ents": false,
+    "lang": false,
+    "font": false,
+    "total": 41
+   }
+  },
+  {
+   "id": 1131059976,
+   "popularity": 3,
+   "updated": 1792297694,
+   "name": "SocketBridge",
+   "author": "EmptyEmeraldTablet",
+   "description": "利用 REPENTOGON 实现的SocketBridgeSever",
+   "icon": null,
+   "categories": [],
+   "lua": true,
+   "game": "repentance",
+   "tags": [
+    "binding-of-isaac",
+    "game",
+    "mod"
+   ],
+   "officialLatest": null,
+   "source": "github.com/EmptyEmeraldTablet/SocketBridge",
+   "versions": [
+    {
+     "version": "2026-10-18",
+     "url": "https://github.com/EmptyEmeraldTablet/SocketBridge/archive/refs/heads/refactor/v2.zip"
+    }
+   ],
+   "sig": {
+    "lua": 1,
+    "png": 0,
+    "snd": 0,
+    "items": false,
+    "players": false,
+    "ents": false,
+    "lang": false,
+    "font": false,
+    "total": 201
+   }
+  },
+  {
+   "id": 736976224,
+   "popularity": 3,
+   "updated": 1706300250,
+   "name": "isaac-qualityonsprites-mod",
+   "author": "boildead",
+   "description": null,
+   "icon": "https://raw.githubusercontent.com/boildead/isaac-qualityonsprites-mod/main/image.jpg",
+   "categories": [
+    "skins"
+   ],
+   "lua": false,
+   "game": "repentance",
+   "tags": [],
+   "officialLatest": "0.0.3",
+   "source": "github.com/boildead/isaac-qualityonsprites-mod",
+   "versions": [
+    {
+     "version": "0.0.3",
+     "url": "https://github.com/boildead/isaac-qualityonsprites-mod/releases/download/v0.0.3/pc.zip"
+    },
+    {
+     "version": "0.0.2",
+     "url": "https://github.com/boildead/isaac-qualityonsprites-mod/releases/download/v0.0.2/pc.zip"
+    },
+    {
+     "version": "0.0.1",
+     "url": "https://github.com/boildead/isaac-qualityonsprites-mod/releases/download/v0.0.1/pc.zip"
+    }
+   ],
+   "sig": {
+    "lua": 0,
+    "png": 711,
+    "snd": 0,
+    "items": false,
+    "players": false,
+    "ents": false,
+    "lang": false,
+    "font": false,
+    "total": 720
+   }
+  },
+  {
+   "id": 493204650,
+   "popularity": 3,
+   "updated": 1759065698,
+   "name": "BOI-Improved-Backdrops",
+   "author": "PixelPlz",
+   "description": "Public repository for the mod \"Improved Backdrops and Visuals\" for the Binding of Isaac: Repentance",
+   "icon": null,
+   "categories": [],
+   "lua": true,
+   "game": "repentance",
+   "tags": [],
+   "officialLatest": null,
+   "source": "github.com/PixelPlz/BOI-Improved-Backdrops",
+   "versions": [
+    {
+     "version": "2025-09-28",
+     "url": "https://github.com/PixelPlz/BOI-Improved-Backdrops/archive/refs/heads/main.zip"
+    }
+   ],
+   "sig": {
+    "lua": 1,
+    "png": 285,
+    "snd": 0,
+    "items": false,
+    "players": false,
+    "ents": false,
+    "lang": false,
+    "font": false,
+    "total": 363
+   }
+  },
+  {
    "id": 200248289,
    "popularity": 65,
    "updated": 1547957526,
@@ -1041,6 +1396,40 @@
     "lang": false,
     "font": false,
     "total": 36
+   }
+  },
+  {
+   "id": 200492718,
+   "popularity": 33,
+   "updated": 1706479408,
+   "name": "FIRE IN THE HOLE!! ????????????????????",
+   "author": "MOverERR",
+   "description": null,
+   "icon": "https://images.gamebanana.com/img/ss/mods/220-90_65b6cec9f3686.jpg",
+   "categories": [
+    "items"
+   ],
+   "lua": true,
+   "game": "repentance",
+   "tags": [],
+   "officialLatest": "2024-01-28",
+   "source": "gamebanana.com",
+   "versions": [
+    {
+     "version": "2024-01-28",
+     "url": "https://gamebanana.com/dl/1129783"
+    }
+   ],
+   "sig": {
+    "lua": 1,
+    "png": 4,
+    "snd": 2,
+    "items": true,
+    "players": false,
+    "ents": false,
+    "lang": false,
+    "font": false,
+    "total": 21
    }
   }
  ]
