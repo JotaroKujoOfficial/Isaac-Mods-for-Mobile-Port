@@ -1,6 +1,6 @@
 {
  "schema": 5,
- "updated": "2026-12-01T20:51:59.542598Z",
+ "updated": "2026-12-02T11:59:45.394891Z",
  "mods": [
   {
    "id": 243083536,
@@ -9,7 +9,7 @@
    "name": "External-Item-Descriptions",
    "author": "wofsauge",
    "description": "This mod displays detailed information about all items, trinkets, cards, runes and pills DIRECTLY onto your screen. Say goodbye to your browser tab with platinumgod or the wiki open ;) The Steam-Workshop version of this mod is compatible with Afterbirth+, Repentance, Repentogon and Repentance+. There are also versions for Rebirth or Afterbirth , as well as Epic Games, GoG and other sources . Need help or want to chat? Join our Discord server! Check this project out on GitHub! Compatible with Afterbirth+, Repentance and Repentogon Displays information for all collectibles, trinkets, cards, runes, pills, horsepills and some rooms Displays additional information like item type, charges, transformations, Spindown Dice results, Bag of Crafting recipes, TMTRAINER item effects (Detailed informations require REPENTOGON installed!), and much much more! Mod support for nearly all mods! Extended fe",
-   "icon": null,
+   "icon": "https://avatars.githubusercontent.com/u/245725?v=4&s=128",
    "categories": [
     "fonts"
    ],
@@ -51,7 +51,7 @@
    "name": "isaac-mod-config-menu",
    "author": "Zamiell",
    "description": "Mod Config Menu Pure Introduction Mod Config Menu is a library to that allows other mods to have a settings menu. You should only subscribe to this mod if you have other mods that use it. Installing Click on the green \"Subscribe\" button above, which will cause Steam to automatically download the mod. Then, the next time you open the game, the mod will appear in the \"Mods\" submenu. More Info For more information, read the README file for this mod on GitHub . Before posting a comment below, read the entire README on GitHub. Comments asking questions that have already been covered in the README will be deleted.",
-   "icon": null,
+   "icon": "https://avatars.githubusercontent.com/u/5511220?v=4&s=128",
    "categories": [],
    "lua": true,
    "game": "repentance",
@@ -83,7 +83,7 @@
    "name": "isaac-szx-chinese-console",
    "author": "enthusiasmgame2001",
    "description": "The whole mod description in English or in Chinese locates in the discussion forum due to the line limit here. The whole mod description in English or in Chinese locates in the discussion forum due to the line limit here. The whole mod description in English or in Chinese locates in the discussion forum due to the line limit here. 由于行数限制，完整的mod描述介绍将在讨论区中展示（中英双语） 由于行数限制，完整的mod描述介绍将在讨论区中展示（中英双语） 由于行数限制，完整的mod描述介绍将在讨论区中展示（中英双语） ----------------------------------------------------------------- 这是一个拥有诸多功能的控制台mod！ （v2.24更新：若安装了IsaacSocket，打开三只熊中文控制台界面时游戏会完全暂停） （v2.21更新：你无需将全屏 、静音 、暂停 三个按键改为 ，输入指令时不再触发全屏、静音、暂停效果） （v2.03更新：你无需在option.ini文件中把以撒的官方控制台关闭，也可以正常使用本控制台mod） 具体的控制台功能详情，可以来看我的b站视频，视频讲解地会比较细致，也更加容易理解~ 有任何问题欢迎联系我，祝大家玩的愉快！ 更新日志： v3.14更新 三只熊中文控制台联机模式的模块兼容了忏悔+正式版(v1.9.7.20) v3.13更新 兼容了忏悔+正式版(v1.9.7.19) v3.12更新 兼容了忏悔+1.9.7.13版本 lua指令不再能显示错误信息（为了三只熊中文控制台在忏悔+1.9.7.13版本上能够正常运行不得不做的妥协） v3.11更新 恢复 ",
-   "icon": null,
+   "icon": "https://avatars.githubusercontent.com/u/138776647?v=4&s=128",
    "categories": [
     "fonts",
     "tools"
@@ -118,7 +118,7 @@
    "name": "IsaacOnTwitchReloaded",
    "author": "VirtualZer0",
    "description": "Allow your audience to participate in the game! This mod gives you the possibility to connect your Youtube and Twitch chats, giving your viewers the ability to vote for what's happening on the screen. Features - Events Viewers can choose special events that have different effects on your run - Subscribers All Twitch subscribers and YouTube sponsors will come into play as your companions - Interactivity Viewers get a gigantic amount of control over the game: from tossing out coins and items to controlling player movement with commands in the chat room - New items and trinkets Find special Twitch rooms in the runs - there will be something completely new waiting for you in there How to play Before starting the game, make sure you have --luadebug flag in the game's startup parameters. IT IS IMPORTANT! If you do not do this, the mod will not start ( Instruction ) Run the game and start the r",
-   "icon": null,
+   "icon": "https://avatars.githubusercontent.com/u/45962846?v=4&s=128",
    "categories": [
     "bosses",
     "fonts",
@@ -171,7 +171,7 @@
    "name": "eden-seed-finder",
    "author": "2o181o28",
    "description": null,
-   "icon": null,
+   "icon": "https://avatars.githubusercontent.com/u/44540759?v=4&s=128",
    "categories": [
     "items"
    ],
@@ -205,7 +205,7 @@
    "name": "MinimapAPI",
    "author": "TazTxUK",
    "description": "A mod that provides an easy to use API for editing the minimap of the game, while also providing a lot of customization features for the player itself. Features: - Dynamically resizable minimap - Over 50 new unique custom icons for pickups, slot machines and beggars - Highly configurable: Turn on/off parts of the minimap, like shadows or icons - Smooth minimap movement (1.0 is instant, 0.1 is very slow) - New map mode: Small full map (display all rooms in small form!) - Powerful API that allows a lot of manipulation of the minimap - Add Map Curse Icons (restock, curses) - And loads of other QoL improvements if you see two minimaps, restart your game! Special Thanks: - filloax, Kittenchilly and Meowlala for helping on development of this mod - Chinpokomon_ for the White Fireplace Icon visit this project on GitHub! A Documentation can be found here",
-   "icon": null,
+   "icon": "https://avatars.githubusercontent.com/u/26661048?v=4&s=128",
    "categories": [],
    "lua": true,
    "game": "repentance",
@@ -239,7 +239,7 @@
    "name": "Enhanced-Boss-Bars",
    "author": "wofsauge",
    "description": "A mod that reimagines boss health bars to be more unique, customizeable and responsive. Features Unique icons for every boss Over 45 special bar designs One bar for each individual boss and boss segement Fully customizable Full modding support Known Issues Double bars / vanilla and modded bars visible Double bars can be caused by changing the games language, the very first installation of this mod or a conflicting mod. This mod currently is incompatible with any other mod that alters the boss bar design in any way. This issue manifests itself that the vanilla boss hp bar is visible alongside the bars added by this mod. To fix this issue, if you have, deactivate all other mods that alter the boss bar design, and restart the game. Incompatible mods Any mod that alters the boss bars Configuration You can use ' Mod config Menu ' to customize this mod! Alternatively you can edit the config.lu",
-   "icon": null,
+   "icon": "https://avatars.githubusercontent.com/u/245725?v=4&s=128",
    "categories": [],
    "lua": true,
    "game": "repentance",
@@ -271,7 +271,7 @@
    "name": "isaac-planetarium-chance",
    "author": "Sectimus",
    "description": "Displays the chance of a planetarium being present (on the current floor) in the HUD. Takes into account all items, collectibles and modifiers. Items that affect the chance of a planetarium spawn will not show until you enter the next floor, as your current floor layout will not change. Make sure you have the requirements unlocked to be able to actually see the planetarium. If you continue a previous run, the displayed value may not be correct for the current floor, however will correct itself for the following floor. Sometimes the icon colour will be wrong, there is no way around this without the devs actually fixing the shader bug. (interim workaround is now implemented) There is currently a bug introduced into the base game of issac version v1.9.7.17 that breaks all mods that use shaders - please email the team so they are aware (I have done a few times now myself but have received no",
-   "icon": null,
+   "icon": "https://avatars.githubusercontent.com/u/33827951?v=4&s=128",
    "categories": [],
    "lua": true,
    "game": "repentance",
@@ -303,7 +303,7 @@
    "name": "IsaacSocket-Mod",
    "author": "LanbingIce",
    "description": null,
-   "icon": null,
+   "icon": "https://avatars.githubusercontent.com/u/33667633?v=4&s=128",
    "categories": [],
    "lua": true,
    "game": "repentance",
@@ -335,7 +335,7 @@
    "name": "binding-of-isaac-ai",
    "author": "2-X",
    "description": "An artificial intelligence agent that plays The Binding of Isaac - Afterbirth+",
-   "icon": null,
+   "icon": "https://avatars.githubusercontent.com/u/36829176?v=4&s=128",
    "categories": [],
    "lua": true,
    "game": "afterbirth",
@@ -403,7 +403,7 @@
    "name": "Specialistabp",
    "author": "D00NIK",
    "description": "ALPHA!!! Only for AB+. This mod is a port of Specialist Dance for Good Items ( for AB+ DLC. When Isaac finds an item of 4th Quality in Repentance ranking, he'll dance and the music will play! It is currently in alpha phase, beware of bugs (only visual, music). Current known bugs to be fixed: - too loud/quiet music at the start of music Seams to be fixed - restarting the game will NOT save items to which Isaac was dancing (that means you can dance to the same items multiple times on restart) - does not count start items (e.g. you can dance to Isaac's d6 on active item replace) Current UNAVAILABLE features: - adding custom music, characters - no config, you can't give a custom item list or disable music - disabling trigger on blind curse Have fun!",
-   "icon": null,
+   "icon": "https://avatars.githubusercontent.com/u/65020944?v=4&s=128",
    "categories": [],
    "lua": true,
    "game": "repentance",
@@ -441,7 +441,7 @@
    "name": "TBoI-AP-Mod",
    "author": "Cyb3RGER",
    "description": "The Binding of Isaac Repentance Mod for AP Integration",
-   "icon": null,
+   "icon": "https://avatars.githubusercontent.com/u/20642139?v=4&s=128",
    "categories": [
     "items"
    ],
@@ -523,7 +523,7 @@
    "name": "cartridge",
    "author": "TeamHY",
    "description": "The Binding of Isaac: Repentance mod preset save utility",
-   "icon": null,
+   "icon": "https://avatars.githubusercontent.com/u/30774721?v=4&s=128",
    "categories": [
     "tools"
    ],
@@ -565,7 +565,7 @@
    "name": "700000items",
    "author": "Jellonator",
    "description": "Do you like The Binding of Isaac? Are you bored of the currently existing items and wish there were more of them? Like, a lot more? Maybe even 700,000 * more? Well, then this mod is for you! Features - 2,000 randomly generated items - 30 randomly generated pill effects - 100 randomly generated trinkets - random item sprites - random item stats - random item effects - random item names - random item descriptions - random familiars You can also check out this mod on The Modding of Isaac Don't worry if starting the game or run takes too long, that's normal. The mod is large and takes time to start up. The name \"700,000 Items\" is a reference to Jerma's video on the game 700,000 Games . The mod itself kinda plays on those weird bootleg games that advertise a bunch of games, but end up only having like 192. *there is not actually 700,000 items. Not that it would be impossible, but it makes the",
-   "icon": null,
+   "icon": "https://avatars.githubusercontent.com/u/1700153?v=4&s=128",
    "categories": [],
    "lua": true,
    "game": "afterbirth",
@@ -597,7 +597,7 @@
    "name": "BOI-Reworked-Foes",
    "author": "PixelPlz",
    "description": "Public repository for the mod \"Improved & Reworked Foes\" for the Binding of Isaac: Repentance",
-   "icon": null,
+   "icon": "https://avatars.githubusercontent.com/u/101890162?v=4&s=128",
    "categories": [
     "bosses"
    ],
@@ -672,7 +672,7 @@
    "name": "BossRushWaveCounter",
    "author": "AaronCohen21",
    "description": "WHAT DOES IT DO? This quality-of-life mod adds a wave counter similar to Greed Mode to the HUD for Boss Rush! MOD CONFIG MENU This mod supports Mod Config Menu! Get it here ! With Mod Config Menu, you will be able to customise the Boss Rush Wave Counter even further by: Changing the RGB values in the counters text Using custom presets to make moving the counter into juuuuuust the right spot even easier Enabling a custom \"Boss Bar\" preset to put the counter right in place of the Boss HP Bar, and move it out of the way during the fight Using custom UI Scaling to change the counter's size HOW DO I MOVE THE COUNTER? First you need to be in Boss Rush. I find the easiest way to do this is to start up any challange from the main menu since achievements are locked during challanges so you won't accidentally unlock anything. Next open the console with \"~\" and run the following commands \"stage 5\" ",
-   "icon": null,
+   "icon": "https://avatars.githubusercontent.com/u/35773503?v=4&s=128",
    "categories": [
     "tools"
    ],
@@ -710,7 +710,7 @@
    "name": "IsaacCoyote",
    "author": "QDis233",
    "description": "挨电",
-   "icon": null,
+   "icon": "https://avatars.githubusercontent.com/u/141927675?v=4&s=128",
    "categories": [],
    "lua": true,
    "game": "repentance",
@@ -750,7 +750,7 @@
    "name": "IsaacOnTwitchFixBlackScreen",
    "author": "VirtualZer0",
    "description": "[OBSOLETE] This mod should fix black screen in Isaac On Twitch Reloaded mod",
-   "icon": null,
+   "icon": "https://avatars.githubusercontent.com/u/45962846?v=4&s=128",
    "categories": [],
    "lua": true,
    "game": "repentance",
@@ -787,7 +787,7 @@
    "name": "tboi-project",
    "author": "HalfFace666",
    "description": "mod mod mod for binding of isaac mod binding isaac mod yes with big boobs and many dongers",
-   "icon": null,
+   "icon": "https://avatars.githubusercontent.com/u/98479814?v=4&s=128",
    "categories": [
     "bosses"
    ],
@@ -821,7 +821,7 @@
    "name": "Printer",
    "author": "CalartsMonke",
    "description": "Printer Mod for The Binding of Isaac Repentance",
-   "icon": null,
+   "icon": "https://avatars.githubusercontent.com/u/97069162?v=4&s=128",
    "categories": [
     "bosses",
     "items"
@@ -856,7 +856,7 @@
    "name": "isaac-mod-config-menu-chinese",
    "author": "frto027",
    "description": "这是Mod Config Menu的中文版本（中文字体+翻译api支持） This is the Chinese version of Mod Config Menu. If you don't speak Chinese, don't use it. No new features will be added to this mod, but if someone else maintains the original version of MCM, I may follow in to ensure compatibility. Chinese font support is added. The translation API is added to the original logic. Original mod link (thanks to the original author piber): I'm not the original author. Sorry but I don't have enough time to maintain the functions. Please don't ask anything other than the Chinese version here.",
-   "icon": null,
+   "icon": "https://avatars.githubusercontent.com/u/20887940?v=4&s=128",
    "categories": [
     "fonts",
     "lang"
@@ -891,7 +891,7 @@
    "name": "BOI-Off-Screen-Indicators",
    "author": "PixelPlz",
    "description": "Public repository for the mod \"Off-Screen Indicators\" for the Binding of Isaac: Repentance",
-   "icon": null,
+   "icon": "https://avatars.githubusercontent.com/u/101890162?v=4&s=128",
    "categories": [],
    "lua": true,
    "game": "repentance",
@@ -923,7 +923,7 @@
    "name": "RepentogonBackport",
    "author": "catinsurance",
    "description": "A backport of Isaac Repentance+ features to the version Repentogon support.",
-   "icon": null,
+   "icon": "https://avatars.githubusercontent.com/u/65452914?v=4&s=128",
    "categories": [],
    "lua": true,
    "game": "repentance",
@@ -955,7 +955,7 @@
    "name": "SocketBridge",
    "author": "EmptyEmeraldTablet",
    "description": "利用 REPENTOGON 实现的SocketBridgeSever",
-   "icon": null,
+   "icon": "https://avatars.githubusercontent.com/u/145552517?v=4&s=128",
    "categories": [],
    "lua": true,
    "game": "repentance",
@@ -1033,7 +1033,7 @@
    "name": "BOI-Improved-Backdrops",
    "author": "PixelPlz",
    "description": "Public repository for the mod \"Improved Backdrops and Visuals\" for the Binding of Isaac: Repentance",
-   "icon": null,
+   "icon": "https://avatars.githubusercontent.com/u/101890162?v=4&s=128",
    "categories": [],
    "lua": true,
    "game": "repentance",
@@ -1056,6 +1056,50 @@
     "lang": false,
     "font": false,
     "total": 363
+   }
+  },
+  {
+   "id": 868647943,
+   "popularity": 3,
+   "updated": 1796099529,
+   "name": "Edith-Rebuilt",
+   "author": "Edith-Rebuilt",
+   "description": "WARNING: THIS MOD REQUIRES REPENTOGON TO WORK A whole rework and expansion of the cut classic from Antibirth: Edith Edith: Rebuilt is a mod that brings back Edith, the cut character from Antibirth, with a complete rework that resembles the classic Antibirth gameplay style, a full set of unlocks, and a Tainted counterpart Main Features Reworked gameplay: Enjoy a refined character experience, without feeling too different from Antibirth's experience Over 25 unlocks: Over 15 items, 4 trinkets, 2 challenges, and more, including an unlock method even for Edith and a Tainted counterpart Rebuilt Edith: Controled jump: Now Edith's jump is controlled by a button instead of being automatic, giving her more control Two types of stomps: Protect yourself with defensive stomps (by holding the jump button) and counterattack with classic ofensive stomps Salt the enemies: Use defensive stomps to apply a ",
+   "icon": "https://avatars.githubusercontent.com/u/310814101?v=4&s=128",
+   "categories": [
+    "bosses",
+    "characters",
+    "items"
+   ],
+   "lua": true,
+   "game": "repentance",
+   "tags": [],
+   "officialLatest": "1.9.0a",
+   "source": "github.com/Edith-Rebuilt/Edith-Rebuilt",
+   "versions": [
+    {
+     "version": "1.9.0a",
+     "url": "https://github.com/Edith-Rebuilt/Edith-Rebuilt/releases/download/v1.9.0a/Edith-Rebuilt.zip"
+    },
+    {
+     "version": "1.9.0",
+     "url": "https://github.com/Edith-Rebuilt/Edith-Rebuilt/releases/download/v1.9.0/Edith-Rebuilt.zip"
+    },
+    {
+     "version": "1.8.3",
+     "url": "https://github.com/Edith-Rebuilt/Edith-Rebuilt/releases/download/v1.8.3/Edith-Rebuilt.zip"
+    }
+   ],
+   "sig": {
+    "lua": 178,
+    "png": 189,
+    "snd": 29,
+    "items": true,
+    "players": true,
+    "ents": true,
+    "lang": false,
+    "font": false,
+    "total": 558
    }
   },
   {
