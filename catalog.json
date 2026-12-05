@@ -1,11 +1,11 @@
 {
  "schema": 5,
- "updated": "2026-12-04T04:12:47.951769Z",
+ "updated": "2026-12-05T11:52:09.878424Z",
  "mods": [
   {
    "id": 243083536,
-   "popularity": 365,
-   "updated": 1796320040,
+   "popularity": 366,
+   "updated": 1796398379,
    "name": "External-Item-Descriptions",
    "author": "wofsauge",
    "description": "This mod displays detailed information about all items, trinkets, cards, runes and pills DIRECTLY onto your screen. Say goodbye to your browser tab with platinumgod or the wiki open ;) The Steam-Workshop version of this mod is compatible with Afterbirth+, Repentance, Repentogon and Repentance+. There are also versions for Rebirth or Afterbirth , as well as Epic Games, GoG and other sources . Need help or want to chat? Join our Discord server! Check this project out on GitHub! Compatible with Afterbirth+, Repentance and Repentogon Displays information for all collectibles, trinkets, cards, runes, pills, horsepills and some rooms Displays additional information like item type, charges, transformations, Spindown Dice results, Bag of Crafting recipes, TMTRAINER item effects (Detailed informations require REPENTOGON installed!), and much much more! Mod support for nearly all mods! Extended fe",
@@ -1313,7 +1313,7 @@
   },
   {
    "id": 200676559,
-   "popularity": 22,
+   "popularity": 23,
    "updated": 1778534595,
    "name": "Babyl'",
    "author": "Niko_the_flowerman",
