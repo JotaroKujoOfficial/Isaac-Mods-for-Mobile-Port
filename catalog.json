@@ -1,11 +1,11 @@
 {
  "schema": 5,
- "updated": "2026-12-05T11:52:09.878424Z",
+ "updated": "2026-12-06T11:44:14.547055Z",
  "mods": [
   {
    "id": 243083536,
-   "popularity": 366,
-   "updated": 1796398379,
+   "popularity": 367,
+   "updated": 1796477578,
    "name": "External-Item-Descriptions",
    "author": "wofsauge",
    "description": "This mod displays detailed information about all items, trinkets, cards, runes and pills DIRECTLY onto your screen. Say goodbye to your browser tab with platinumgod or the wiki open ;) The Steam-Workshop version of this mod is compatible with Afterbirth+, Repentance, Repentogon and Repentance+. There are also versions for Rebirth or Afterbirth , as well as Epic Games, GoG and other sources . Need help or want to chat? Join our Discord server! Check this project out on GitHub! Compatible with Afterbirth+, Repentance and Repentogon Displays information for all collectibles, trinkets, cards, runes, pills, horsepills and some rooms Displays additional information like item type, charges, transformations, Spindown Dice results, Bag of Crafting recipes, TMTRAINER item effects (Detailed informations require REPENTOGON installed!), and much much more! Mod support for nearly all mods! Extended fe",
@@ -16,9 +16,13 @@
    "lua": true,
    "game": "repentance",
    "tags": [],
-   "officialLatest": "5.27",
+   "officialLatest": "5.28",
    "source": "github.com/wofsauge/External-Item-Descriptions",
    "versions": [
+    {
+     "version": "5.28",
+     "url": "https://github.com/wofsauge/External-Item-Descriptions/releases/download/V5.28/external.item.descriptions.zip"
+    },
     {
      "version": "5.27",
      "url": "https://github.com/wofsauge/External-Item-Descriptions/releases/download/V5.27/external.item.descriptions.zip"
@@ -26,10 +30,6 @@
     {
      "version": "5.26",
      "url": "https://github.com/wofsauge/External-Item-Descriptions/releases/download/V5.26/external.item.descriptions.zip"
-    },
-    {
-     "version": "5.25",
-     "url": "https://github.com/wofsauge/External-Item-Descriptions/releases/download/V5.25/external.item.descriptions.zip"
     }
    ],
    "sig": {
@@ -1061,7 +1061,7 @@
   {
    "id": 868647943,
    "popularity": 3,
-   "updated": 1796216173,
+   "updated": 1796555862,
    "name": "Edith-Rebuilt",
    "author": "Edith-Rebuilt",
    "description": "WARNING: THIS MOD REQUIRES REPENTOGON TO WORK A whole rework and expansion of the cut classic from Antibirth: Edith Edith: Rebuilt is a mod that brings back Edith, the cut character from Antibirth, with a complete rework that resembles the classic Antibirth gameplay style, a full set of unlocks, and a Tainted counterpart Main Features Reworked gameplay: Enjoy a refined character experience, without feeling too different from Antibirth's experience Over 25 unlocks: Over 15 items, 4 trinkets, 2 challenges, and more, including an unlock method even for Edith and a Tainted counterpart Rebuilt Edith: Controled jump: Now Edith's jump is controlled by a button instead of being automatic, giving her more control Two types of stomps: Protect yourself with defensive stomps (by holding the jump button) and counterattack with classic ofensive stomps Salt the enemies: Use defensive stomps to apply a ",
