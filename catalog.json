@@ -1,6 +1,6 @@
 {
  "schema": 5,
- "updated": "2026-12-06T11:44:14.547055Z",
+ "updated": "2026-12-07T13:13:23.157345Z",
  "mods": [
   {
    "id": 243083536,
@@ -517,6 +517,46 @@
    }
   },
   {
+   "id": 1027508276,
+   "popularity": 5,
+   "updated": 1754708619,
+   "name": "IsaacCoyote",
+   "author": "QDis233",
+   "description": "挨电",
+   "icon": "https://avatars.githubusercontent.com/u/141927675?v=4&s=128",
+   "categories": [],
+   "lua": true,
+   "game": "repentance",
+   "tags": [
+    "dg-lab",
+    "dglab",
+    "isaac-mod"
+   ],
+   "officialLatest": "1.0.1",
+   "source": "github.com/QDis233/IsaacCoyote",
+   "versions": [
+    {
+     "version": "1.0.1",
+     "url": "https://github.com/QDis233/IsaacCoyote/releases/download/v1.0.1/IsaacCoyote-v1.0.1.zip"
+    },
+    {
+     "version": "1.0.0",
+     "url": "https://github.com/QDis233/IsaacCoyote/releases/download/v1.0.0/IsaacCoyote-v1.0.0.zip"
+    }
+   ],
+   "sig": {
+    "lua": 1,
+    "png": 0,
+    "snd": 0,
+    "items": false,
+    "players": false,
+    "ents": false,
+    "lang": false,
+    "font": false,
+    "total": 8
+   }
+  },
+  {
    "id": 668717913,
    "popularity": 5,
    "updated": 1794861543,
@@ -701,46 +741,6 @@
     "lang": false,
     "font": false,
     "total": 19
-   }
-  },
-  {
-   "id": 1027508276,
-   "popularity": 4,
-   "updated": 1754708619,
-   "name": "IsaacCoyote",
-   "author": "QDis233",
-   "description": "挨电",
-   "icon": "https://avatars.githubusercontent.com/u/141927675?v=4&s=128",
-   "categories": [],
-   "lua": true,
-   "game": "repentance",
-   "tags": [
-    "dg-lab",
-    "dglab",
-    "isaac-mod"
-   ],
-   "officialLatest": "1.0.1",
-   "source": "github.com/QDis233/IsaacCoyote",
-   "versions": [
-    {
-     "version": "1.0.1",
-     "url": "https://github.com/QDis233/IsaacCoyote/releases/download/v1.0.1/IsaacCoyote-v1.0.1.zip"
-    },
-    {
-     "version": "1.0.0",
-     "url": "https://github.com/QDis233/IsaacCoyote/releases/download/v1.0.0/IsaacCoyote-v1.0.0.zip"
-    }
-   ],
-   "sig": {
-    "lua": 1,
-    "png": 0,
-    "snd": 0,
-    "items": false,
-    "players": false,
-    "ents": false,
-    "lang": false,
-    "font": false,
-    "total": 8
    }
   },
   {
@@ -1061,7 +1061,7 @@
   {
    "id": 868647943,
    "popularity": 3,
-   "updated": 1796555862,
+   "updated": 1796595152,
    "name": "Edith-Rebuilt",
    "author": "Edith-Rebuilt",
    "description": "WARNING: THIS MOD REQUIRES REPENTOGON TO WORK A whole rework and expansion of the cut classic from Antibirth: Edith Edith: Rebuilt is a mod that brings back Edith, the cut character from Antibirth, with a complete rework that resembles the classic Antibirth gameplay style, a full set of unlocks, and a Tainted counterpart Main Features Reworked gameplay: Enjoy a refined character experience, without feeling too different from Antibirth's experience Over 25 unlocks: Over 15 items, 4 trinkets, 2 challenges, and more, including an unlock method even for Edith and a Tainted counterpart Rebuilt Edith: Controled jump: Now Edith's jump is controlled by a button instead of being automatic, giving her more control Two types of stomps: Protect yourself with defensive stomps (by holding the jump button) and counterattack with classic ofensive stomps Salt the enemies: Use defensive stomps to apply a ",
