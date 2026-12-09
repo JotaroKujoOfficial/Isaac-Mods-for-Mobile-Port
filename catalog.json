@@ -1,6 +1,6 @@
 {
  "schema": 5,
- "updated": "2026-12-08T14:16:18.819683Z",
+ "updated": "2026-12-09T16:24:34.249549Z",
  "mods": [
   {
    "id": 243083536,
@@ -744,6 +744,42 @@
    }
   },
   {
+   "id": 1131059976,
+   "popularity": 4,
+   "updated": 1792297694,
+   "name": "SocketBridge",
+   "author": "EmptyEmeraldTablet",
+   "description": "利用 REPENTOGON 实现的SocketBridgeSever",
+   "icon": "https://avatars.githubusercontent.com/u/145552517?v=4&s=128",
+   "categories": [],
+   "lua": true,
+   "game": "repentance",
+   "tags": [
+    "binding-of-isaac",
+    "game",
+    "mod"
+   ],
+   "officialLatest": null,
+   "source": "github.com/EmptyEmeraldTablet/SocketBridge",
+   "versions": [
+    {
+     "version": "2026-10-18",
+     "url": "https://github.com/EmptyEmeraldTablet/SocketBridge/archive/refs/heads/refactor/v2.zip"
+    }
+   ],
+   "sig": {
+    "lua": 1,
+    "png": 0,
+    "snd": 0,
+    "items": false,
+    "players": false,
+    "ents": false,
+    "lang": false,
+    "font": false,
+    "total": 201
+   }
+  },
+  {
    "id": 258359600,
    "popularity": 4,
    "updated": 1624990152,
@@ -946,42 +982,6 @@
     "lang": false,
     "font": false,
     "total": 41
-   }
-  },
-  {
-   "id": 1131059976,
-   "popularity": 3,
-   "updated": 1792297694,
-   "name": "SocketBridge",
-   "author": "EmptyEmeraldTablet",
-   "description": "利用 REPENTOGON 实现的SocketBridgeSever",
-   "icon": "https://avatars.githubusercontent.com/u/145552517?v=4&s=128",
-   "categories": [],
-   "lua": true,
-   "game": "repentance",
-   "tags": [
-    "binding-of-isaac",
-    "game",
-    "mod"
-   ],
-   "officialLatest": null,
-   "source": "github.com/EmptyEmeraldTablet/SocketBridge",
-   "versions": [
-    {
-     "version": "2026-10-18",
-     "url": "https://github.com/EmptyEmeraldTablet/SocketBridge/archive/refs/heads/refactor/v2.zip"
-    }
-   ],
-   "sig": {
-    "lua": 1,
-    "png": 0,
-    "snd": 0,
-    "items": false,
-    "players": false,
-    "ents": false,
-    "lang": false,
-    "font": false,
-    "total": 201
    }
   },
   {
