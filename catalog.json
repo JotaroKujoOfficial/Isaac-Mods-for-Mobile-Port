@@ -1,6 +1,6 @@
 {
  "schema": 5,
- "updated": "2026-12-19T09:09:07.366186Z",
+ "updated": "2026-12-20T09:16:28.058620Z",
  "mods": [
   {
    "id": 243083536,
@@ -235,7 +235,7 @@
   {
    "id": 420485907,
    "popularity": 13,
-   "updated": 1775211271,
+   "updated": 1797684074,
    "name": "Enhanced-Boss-Bars",
    "author": "wofsauge",
    "description": "A mod that reimagines boss health bars to be more unique, customizeable and responsive. Features Unique icons for every boss Over 45 special bar designs One bar for each individual boss and boss segement Fully customizable Full modding support Known Issues Double bars / vanilla and modded bars visible Double bars can be caused by changing the games language, the very first installation of this mod or a conflicting mod. This mod currently is incompatible with any other mod that alters the boss bar design in any way. This issue manifests itself that the vanilla boss hp bar is visible alongside the bars added by this mod. To fix this issue, if you have, deactivate all other mods that alter the boss bar design, and restart the game. Incompatible mods Any mod that alters the boss bars Configuration You can use ' Mod config Menu ' to customize this mod! Alternatively you can edit the config.lu",
@@ -248,7 +248,7 @@
    "source": "github.com/wofsauge/Enhanced-Boss-Bars",
    "versions": [
     {
-     "version": "2026-04-03",
+     "version": "2026-12-19",
      "url": "https://github.com/wofsauge/Enhanced-Boss-Bars/archive/refs/heads/main.zip"
     }
    ],
@@ -297,40 +297,8 @@
    }
   },
   {
-   "id": 689542809,
-   "popularity": 11,
-   "updated": 1710496891,
-   "name": "IsaacSocket-Mod",
-   "author": "LanbingIce",
-   "description": null,
-   "icon": "https://avatars.githubusercontent.com/u/33667633?v=4&s=128",
-   "categories": [],
-   "lua": true,
-   "game": "repentance",
-   "tags": [],
-   "officialLatest": null,
-   "source": "github.com/LanbingIce/IsaacSocket-Mod",
-   "versions": [
-    {
-     "version": "2024-03-15",
-     "url": "https://github.com/LanbingIce/IsaacSocket-Mod/archive/refs/heads/main.zip"
-    }
-   ],
-   "sig": {
-    "lua": 7,
-    "png": 0,
-    "snd": 0,
-    "items": false,
-    "players": false,
-    "ents": false,
-    "lang": false,
-    "font": false,
-    "total": 25
-   }
-  },
-  {
    "id": 183830562,
-   "popularity": 10,
+   "popularity": 11,
    "updated": 1556409140,
    "name": "binding-of-isaac-ai",
    "author": "2-X",
@@ -362,6 +330,38 @@
     "lang": false,
     "font": false,
     "total": 35
+   }
+  },
+  {
+   "id": 689542809,
+   "popularity": 11,
+   "updated": 1710496891,
+   "name": "IsaacSocket-Mod",
+   "author": "LanbingIce",
+   "description": null,
+   "icon": "https://avatars.githubusercontent.com/u/33667633?v=4&s=128",
+   "categories": [],
+   "lua": true,
+   "game": "repentance",
+   "tags": [],
+   "officialLatest": null,
+   "source": "github.com/LanbingIce/IsaacSocket-Mod",
+   "versions": [
+    {
+     "version": "2024-03-15",
+     "url": "https://github.com/LanbingIce/IsaacSocket-Mod/archive/refs/heads/main.zip"
+    }
+   ],
+   "sig": {
+    "lua": 7,
+    "png": 0,
+    "snd": 0,
+    "items": false,
+    "players": false,
+    "ents": false,
+    "lang": false,
+    "font": false,
+    "total": 25
    }
   },
   {
@@ -479,7 +479,7 @@
   {
    "id": 957543380,
    "popularity": 5,
-   "updated": 1743702600,
+   "updated": 1797712585,
    "name": "Disable-Music-In-Pause-Menu",
    "author": "emp0ry",
    "description": "Disable Music In Pause Menu Version: 1.0 Compatibility: Repentance (needs Repentogon) Author: emp0ry Description: Mutes music when you pause in-game and turns it back on when you resume or go to the main menu. Works only with Repentogon . Check the project on GitHub ! Features: - Music OFF when paused, ON when unpaused - Music always ON in main menu - Simple and smooth",
@@ -1061,7 +1061,7 @@
   {
    "id": 868647943,
    "popularity": 3,
-   "updated": 1797321655,
+   "updated": 1797752797,
    "name": "Edith-Rebuilt",
    "author": "Edith-Rebuilt",
    "description": "WARNING: THIS MOD REQUIRES REPENTOGON TO WORK A whole rework and expansion of the cut classic from Antibirth: Edith Edith: Rebuilt is a mod that brings back Edith, the cut character from Antibirth, with a complete rework that resembles the classic Antibirth gameplay style, a full set of unlocks, and a Tainted counterpart Main Features Reworked gameplay: Enjoy a refined character experience, without feeling too different from Antibirth's experience Over 25 unlocks: Over 15 items, 4 trinkets, 2 challenges, and more, including an unlock method even for Edith and a Tainted counterpart Rebuilt Edith: Controled jump: Now Edith's jump is controlled by a button instead of being automatic, giving her more control Two types of stomps: Protect yourself with defensive stomps (by holding the jump button) and counterattack with classic ofensive stomps Salt the enemies: Use defensive stomps to apply a ",
@@ -1177,7 +1177,7 @@
   },
   {
    "id": 200653869,
-   "popularity": 14,
+   "popularity": 15,
    "updated": 1771285212,
    "name": "Susie's Axe Over Donkey Jaw Bone",
    "author": "Rolinski Rolin",
@@ -1313,7 +1313,7 @@
   },
   {
    "id": 200676559,
-   "popularity": 24,
+   "popularity": 25,
    "updated": 1778534595,
    "name": "Babyl'",
    "author": "Niko_the_flowerman",
