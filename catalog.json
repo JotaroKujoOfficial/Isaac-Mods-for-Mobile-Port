@@ -1,6 +1,6 @@
 {
  "schema": 5,
- "updated": "2026-12-22T10:04:38.604357Z",
+ "updated": "2026-12-23T09:53:25.423976Z",
  "mods": [
   {
    "id": 243083536,
@@ -1059,6 +1059,44 @@
    }
   },
   {
+   "id": 663109307,
+   "popularity": 3,
+   "updated": 1689278027,
+   "name": "tboiAchievementUnlocker",
+   "author": "Kevadroz",
+   "description": "This mod allows you to check what is unlocked with ease! As many modders know, Isaac's Mod API does not have a way to check whether any achievement, character, etc. is unlocked or not. This library allows you to do just that. How does it work? This mod works by adding 637 201 items to the game (don't worry, you shouldn't encounter any of these in a run), each tied to one of the game's achievements, then at the start of a new run it checks it's availability along vanilla unlockables and if it succeeds it marks the associated achievement as unlocked. Limitations The check is only performed on the start of a new run, new floor or when continuing a run from the file menu. May cause TMTrainer items to be more boring (untested) Developer Info Head to the GitHub repository for documentation. This mod can't really be embedded inside another due to the 201 collectibles it adds.",
+   "icon": "https://avatars.githubusercontent.com/u/16049149?v=4&s=128",
+   "categories": [
+    "items"
+   ],
+   "lua": true,
+   "game": "repentance",
+   "tags": [
+    "mods",
+    "repentance",
+    "the-binding-of-isaac"
+   ],
+   "officialLatest": null,
+   "source": "github.com/Kevadroz/tboiAchievementUnlocker",
+   "versions": [
+    {
+     "version": "2023-07-13",
+     "url": "https://github.com/Kevadroz/tboiAchievementUnlocker/archive/refs/heads/main.zip"
+    }
+   ],
+   "sig": {
+    "lua": 4,
+    "png": 0,
+    "snd": 0,
+    "items": true,
+    "players": false,
+    "ents": false,
+    "lang": false,
+    "font": false,
+    "total": 23
+   }
+  },
+  {
    "id": 868647943,
    "popularity": 3,
    "updated": 1797752797,
@@ -1279,7 +1317,7 @@
   },
   {
    "id": 200681720,
-   "popularity": 11,
+   "popularity": 12,
    "updated": 1780156831,
    "name": "non tainted isaac talk RU",
    "author": "Red Kill",
