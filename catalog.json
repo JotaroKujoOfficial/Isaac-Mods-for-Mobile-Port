@@ -1,6 +1,6 @@
 {
  "schema": 5,
- "updated": "2026-12-27T10:17:50.542815Z",
+ "updated": "2026-12-28T11:17:51.067427Z",
  "mods": [
   {
    "id": 243083536,
@@ -557,6 +557,40 @@
    }
   },
   {
+   "id": 452360669,
+   "popularity": 5,
+   "updated": 1643215322,
+   "name": "tboi-project",
+   "author": "HalfFace666",
+   "description": "mod mod mod for binding of isaac mod binding isaac mod yes with big boobs and many dongers",
+   "icon": "https://avatars.githubusercontent.com/u/98479814?v=4&s=128",
+   "categories": [
+    "bosses"
+   ],
+   "lua": true,
+   "game": "repentance",
+   "tags": [],
+   "officialLatest": null,
+   "source": "github.com/HalfFace666/tboi-project",
+   "versions": [
+    {
+     "version": "2022-01-26",
+     "url": "https://github.com/HalfFace666/tboi-project/archive/refs/heads/main.zip"
+    }
+   ],
+   "sig": {
+    "lua": 8,
+    "png": 53,
+    "snd": 0,
+    "items": false,
+    "players": false,
+    "ents": true,
+    "lang": false,
+    "font": false,
+    "total": 191
+   }
+  },
+  {
    "id": 668717913,
    "popularity": 5,
    "updated": 1798286602,
@@ -814,40 +848,6 @@
     "lang": false,
     "font": false,
     "total": 4
-   }
-  },
-  {
-   "id": 452360669,
-   "popularity": 4,
-   "updated": 1643215322,
-   "name": "tboi-project",
-   "author": "HalfFace666",
-   "description": "mod mod mod for binding of isaac mod binding isaac mod yes with big boobs and many dongers",
-   "icon": "https://avatars.githubusercontent.com/u/98479814?v=4&s=128",
-   "categories": [
-    "bosses"
-   ],
-   "lua": true,
-   "game": "repentance",
-   "tags": [],
-   "officialLatest": null,
-   "source": "github.com/HalfFace666/tboi-project",
-   "versions": [
-    {
-     "version": "2022-01-26",
-     "url": "https://github.com/HalfFace666/tboi-project/archive/refs/heads/main.zip"
-    }
-   ],
-   "sig": {
-    "lua": 8,
-    "png": 53,
-    "snd": 0,
-    "items": false,
-    "players": false,
-    "ents": true,
-    "lang": false,
-    "font": false,
-    "total": 191
    }
   },
   {
