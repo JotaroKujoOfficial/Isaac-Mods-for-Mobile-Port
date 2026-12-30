@@ -1,6 +1,6 @@
 {
  "schema": 5,
- "updated": "2026-12-29T10:56:18.761842Z",
+ "updated": "2026-12-30T10:49:06.630899Z",
  "mods": [
   {
    "id": 243083536,
@@ -1214,6 +1214,40 @@
    }
   },
   {
+   "id": 200676559,
+   "popularity": 31,
+   "updated": 1778534595,
+   "name": "Babyl'",
+   "author": "Niko_the_flowerman",
+   "description": "babyl, a purgatory focused character",
+   "icon": "https://images.gamebanana.com/img/ss/mods/220-90_6a0248a925923.jpg",
+   "categories": [
+    "characters"
+   ],
+   "lua": true,
+   "game": "repentance",
+   "tags": [],
+   "officialLatest": "2026-05-11",
+   "source": "gamebanana.com",
+   "versions": [
+    {
+     "version": "2026-05-11",
+     "url": "https://gamebanana.com/dl/1699409"
+    }
+   ],
+   "sig": {
+    "lua": 1,
+    "png": 6,
+    "snd": 0,
+    "items": false,
+    "players": true,
+    "ents": false,
+    "lang": false,
+    "font": false,
+    "total": 23
+   }
+  },
+  {
    "id": 200653869,
    "popularity": 15,
    "updated": 1771285212,
@@ -1347,40 +1381,6 @@
     "lang": false,
     "font": false,
     "total": 13
-   }
-  },
-  {
-   "id": 200676559,
-   "popularity": 26,
-   "updated": 1778534595,
-   "name": "Babyl'",
-   "author": "Niko_the_flowerman",
-   "description": "babyl, a purgatory focused character",
-   "icon": "https://images.gamebanana.com/img/ss/mods/220-90_6a0248a925923.jpg",
-   "categories": [
-    "characters"
-   ],
-   "lua": true,
-   "game": "repentance",
-   "tags": [],
-   "officialLatest": "2026-05-11",
-   "source": "gamebanana.com",
-   "versions": [
-    {
-     "version": "2026-05-11",
-     "url": "https://gamebanana.com/dl/1699409"
-    }
-   ],
-   "sig": {
-    "lua": 1,
-    "png": 6,
-    "snd": 0,
-    "items": false,
-    "players": true,
-    "ents": false,
-    "lang": false,
-    "font": false,
-    "total": 23
    }
   },
   {
