@@ -1,6 +1,6 @@
 {
  "schema": 5,
- "updated": "2027-01-01T11:11:15.311099Z",
+ "updated": "2027-01-02T10:28:59.337924Z",
  "mods": [
   {
    "id": 243083536,
@@ -397,6 +397,46 @@
    }
   },
   {
+   "id": 1027508276,
+   "popularity": 6,
+   "updated": 1754708619,
+   "name": "IsaacCoyote",
+   "author": "QDis233",
+   "description": "挨电",
+   "icon": "https://avatars.githubusercontent.com/u/141927675?v=4&s=128",
+   "categories": [],
+   "lua": true,
+   "game": "repentance",
+   "tags": [
+    "dg-lab",
+    "dglab",
+    "isaac-mod"
+   ],
+   "officialLatest": "1.0.1",
+   "source": "github.com/QDis233/IsaacCoyote",
+   "versions": [
+    {
+     "version": "1.0.1",
+     "url": "https://github.com/QDis233/IsaacCoyote/releases/download/v1.0.1/IsaacCoyote-v1.0.1.zip"
+    },
+    {
+     "version": "1.0.0",
+     "url": "https://github.com/QDis233/IsaacCoyote/releases/download/v1.0.0/IsaacCoyote-v1.0.0.zip"
+    }
+   ],
+   "sig": {
+    "lua": 1,
+    "png": 0,
+    "snd": 0,
+    "items": false,
+    "players": false,
+    "ents": false,
+    "lang": false,
+    "font": false,
+    "total": 8
+   }
+  },
+  {
    "id": 793551022,
    "popularity": 6,
    "updated": 1714394563,
@@ -514,46 +554,6 @@
     "lang": false,
     "font": false,
     "total": 5
-   }
-  },
-  {
-   "id": 1027508276,
-   "popularity": 5,
-   "updated": 1754708619,
-   "name": "IsaacCoyote",
-   "author": "QDis233",
-   "description": "挨电",
-   "icon": "https://avatars.githubusercontent.com/u/141927675?v=4&s=128",
-   "categories": [],
-   "lua": true,
-   "game": "repentance",
-   "tags": [
-    "dg-lab",
-    "dglab",
-    "isaac-mod"
-   ],
-   "officialLatest": "1.0.1",
-   "source": "github.com/QDis233/IsaacCoyote",
-   "versions": [
-    {
-     "version": "1.0.1",
-     "url": "https://github.com/QDis233/IsaacCoyote/releases/download/v1.0.1/IsaacCoyote-v1.0.1.zip"
-    },
-    {
-     "version": "1.0.0",
-     "url": "https://github.com/QDis233/IsaacCoyote/releases/download/v1.0.0/IsaacCoyote-v1.0.0.zip"
-    }
-   ],
-   "sig": {
-    "lua": 1,
-    "png": 0,
-    "snd": 0,
-    "items": false,
-    "players": false,
-    "ents": false,
-    "lang": false,
-    "font": false,
-    "total": 8
    }
   },
   {
@@ -1453,7 +1453,7 @@
   },
   {
    "id": 200593686,
-   "popularity": 23,
+   "popularity": 24,
    "updated": 1746908637,
    "name": "BOYFRIEND IN ISAAC!!",
    "author": "boyfriendfan",
